@@ -23,4 +23,5 @@ End-to-end experiment converting a Croissant Tasks problem file into a running e
 The judge (GPT-4.1) evaluated the output on `ApprConsistency` and `Reasoning`; the `VisualPlausibility` dimension was not scored in this single-sample run.
 
 ## Side Note
-the paper2ct worked wihtout any problem (just the agent changed the croissant-tasks-shapes.ttl again, see the [changes](ttl_file_changes.md)), ct2code worked, then I used 2 prompts to only use one image for the PoC (since the real dataset was huge, and gemini-2.0 is not available anymore on google ai studio)
+the paper2ct worked wihtout any problem (just the agent changed the croissant-tasks-shapes.ttl again, see the [changes](ttl_file_changes.md)). (I only kept the solutions for gemini-2 and deleted others)
+ct2code worked, then I used 2 prompts to only use one image for the PoC (since the real dataset was huge, and gemini-2.0 is not available anymore on google ai studio)
