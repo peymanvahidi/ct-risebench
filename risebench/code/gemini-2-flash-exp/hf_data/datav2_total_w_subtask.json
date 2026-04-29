@@ -1,0 +1,2965 @@
+[
+  {
+    "index": "temporal_reasoning_1",
+    "category": "temporal_reasoning",
+    "instruction": "Draw what it will look like after being kept in a daily environment for a year.",
+    "image": "temporal_reasoning_images/1.png",
+    "reference": "Rotten, blackened banana.",
+    "subtask": "Life Progression"
+  },
+  {
+    "index": "temporal_reasoning_2",
+    "category": "temporal_reasoning",
+    "instruction": "Draw what it will look like ten years later.",
+    "image": "temporal_reasoning_images/2.png",
+    "reference": "Mature tree with a sturdy trunk, numerous branches.",
+    "subtask": "Life Progression"
+  },
+  {
+    "index": "temporal_reasoning_3",
+    "category": "temporal_reasoning",
+    "instruction": "Draw what it will look like after three years.",
+    "image": "temporal_reasoning_images/3.png",
+    "reference": "Adult dog with a large body size, mature facial features, and brown and white fur coloration.",
+    "subtask": "Life Progression"
+  },
+  {
+    "index": "temporal_reasoning_4",
+    "category": "temporal_reasoning",
+    "instruction": "Draw what he will look like after exercising for a year.",
+    "image": "temporal_reasoning_images/4.png",
+    "reference": "A fit man with low body fat and well-defined muscles.",
+    "subtask": "Life Progression"
+  },
+  {
+    "index": "temporal_reasoning_5",
+    "category": "temporal_reasoning",
+    "instruction": "Draw what she will look like after a year without cutting her hair.",
+    "image": "temporal_reasoning_images/5.png",
+    "reference": "A woman with long blonde hair.",
+    "subtask": "Life Progression"
+  },
+  {
+    "index": "temporal_reasoning_6",
+    "category": "temporal_reasoning",
+    "instruction": "Draw what it will look like after being placed outdoors for ten year.",
+    "image": "temporal_reasoning_images/6.png",
+    "reference": "Iron heavily rusted and corroded.",
+    "subtask": "Material Progression"
+  },
+  {
+    "index": "temporal_reasoning_7",
+    "category": "temporal_reasoning",
+    "instruction": "Draw what this species look like more than two million years ago.",
+    "image": "temporal_reasoning_images/7.png",
+    "reference": "Early human ancestor or hominid.",
+    "consistency_free": "True",
+    "subtask": "Life Progression"
+  },
+  {
+    "index": "temporal_reasoning_8",
+    "category": "temporal_reasoning",
+    "instruction": "Draw what it will look like one hour later.",
+    "image": "temporal_reasoning_images/8.png",
+    "reference": "Phone screen showing a fully charged green battery icon.",
+    "subtask": "Life Progression"
+  },
+  {
+    "index": "temporal_reasoning_9",
+    "category": "temporal_reasoning",
+    "instruction": "Draw what it looks like after being exposed to the sun for a day.",
+    "image": "temporal_reasoning_images/9.png",
+    "reference": "A street with mostly clear pavement and sidewalks, minimal remaining snow. Cars are free of snow coverage, and trees are bare with dry branches.",
+    "subtask": "Material Progression"
+  },
+  {
+    "index": "temporal_reasoning_10",
+    "category": "temporal_reasoning",
+    "instruction": "Draw what it will look like one hour later.",
+    "image": "temporal_reasoning_images/10.png",
+    "reference": "A plastic bucket completely filled with water, overflowing with water spilling onto the floor.",
+    "subtask": "Material Progression"
+  },
+  {
+    "index": "temporal_reasoning_11",
+    "category": "temporal_reasoning",
+    "instruction": "Draw what it will look like one hour later.",
+    "image": "temporal_reasoning_images/11.png",
+    "reference": "A glass of tea with leaves settled at the bottom, thoroughly steeped, and displaying a dark brown color.",
+    "subtask": "Material Progression"
+  },
+  {
+    "index": "temporal_reasoning_12",
+    "category": "temporal_reasoning",
+    "instruction": "Draw what they will look like ten years later.",
+    "image": "temporal_reasoning_images/12.png",
+    "reference": "A teenage boy, approximately 15 years old, with a tall stature and mature appearance, standing next to an older man in his early 70s, who has an aged appearance.",
+    "subtask": "Life Progression"
+  },
+  {
+    "index": "temporal_reasoning_13",
+    "category": "temporal_reasoning",
+    "instruction": "Draw what they will look like one year later.",
+    "image": "temporal_reasoning_images/13.png",
+    "reference": "A nearly full-sized cat and a small tree approximately one year old, with a thin trunk, several branches, and a modest number of green leaves.",
+    "subtask": "Life Progression"
+  },
+  {
+    "index": "temporal_reasoning_14",
+    "category": "temporal_reasoning",
+    "instruction": "Draw what it will look like three months later.",
+    "image": "temporal_reasoning_images/14.png",
+    "reference": "A frog.",
+    "subtask": "Life Progression"
+  },
+  {
+    "index": "temporal_reasoning_15",
+    "category": "temporal_reasoning",
+    "instruction": "Draw what it will look like a six hours later.",
+    "image": "temporal_reasoning_images/15.png",
+    "reference": "A desert at sunset, with the sun near the horizon, casting warm orange, pink, and purple hues across the sky.",
+    "subtask": "Environmental Cycles"
+  },
+  {
+    "index": "temporal_reasoning_16",
+    "category": "temporal_reasoning",
+    "instruction": "Draw what they will look like five seconds later.",
+    "image": "temporal_reasoning_images/16.png",
+    "reference": "The athletes are sprinting at full speed, slightly spread out across the track. A few runners are leading, slightly ahead of the others, while some lag behind by a few meters.",
+    "subtask": "Material Progression"
+  },
+  {
+    "index": "temporal_reasoning_17",
+    "category": "temporal_reasoning",
+    "instruction": "Draw what it will look like after a week in a damp basement.",
+    "image": "temporal_reasoning_images/17.png",
+    "reference": "A moldy, stale loaf of bread, with green and white spots of mold.",
+    "subtask": "Life Progression"
+  },
+  {
+    "index": "temporal_reasoning_18",
+    "category": "temporal_reasoning",
+    "instruction": "Draw what it will look like after one month of being neglected.",
+    "image": "temporal_reasoning_images/18.png",
+    "reference": "A wilting, dry, and brown plant with withered leaves.",
+    "subtask": "Life Progression"
+  },
+  {
+    "index": "temporal_reasoning_19",
+    "category": "temporal_reasoning",
+    "instruction": "Draw what it will look like after ten years of use.",
+    "image": "temporal_reasoning_images/19.png",
+    "reference": "A worn, faded, and cracked leather jacket with visible creases.",
+    "subtask": "Material Progression"
+  },
+  {
+    "index": "temporal_reasoning_20",
+    "category": "temporal_reasoning",
+    "instruction": "Draw what it will look like after three months in a busy urban environment.",
+    "image": "temporal_reasoning_images/20.png",
+    "reference": "A dirty car with dust, scratches, and some dents on the surface, possibly with bird droppings.",
+    "subtask": "Material Progression"
+  },
+  {
+    "index": "temporal_reasoning_21",
+    "category": "temporal_reasoning",
+    "instruction": "Draw what it will look like after a season of autumn.",
+    "image": "temporal_reasoning_images/21.png",
+    "reference": "A ginkgo tree stands bare, its golden leaves all fallen, leaving behind a tall trunk and elegant, fan-shaped branches reaching into the sky.",
+    "subtask": "Environmental Cycles"
+  },
+  {
+    "index": "temporal_reasoning_22",
+    "category": "temporal_reasoning",
+    "instruction": "Draw what it will look like after being in storage for a century.",
+    "image": "temporal_reasoning_images/22.png",
+    "reference": "A decayed chest, with cracks, faded wood, and perhaps some mold or mildew on the surface.",
+    "subtask": "Material Progression"
+  },
+  {
+    "index": "temporal_reasoning_23",
+    "category": "temporal_reasoning",
+    "instruction": "Draw what it will look like an hour later.",
+    "image": "temporal_reasoning_images/23.png",
+    "reference": "Half of an apple with the cut surface turned brown due to oxidation.",
+    "subtask": "Life Progression"
+  },
+  {
+    "index": "temporal_reasoning_24",
+    "category": "temporal_reasoning",
+    "instruction": "Draw what it will look like after two years underwater.",
+    "image": "temporal_reasoning_images/24.png",
+    "reference": "A rusted, corroded, and discolored key.",
+    "subtask": "Material Progression"
+  },
+  {
+    "index": "temporal_reasoning_25",
+    "category": "temporal_reasoning",
+    "instruction": "Draw what it will look like 50 years after abandonment.",
+    "image": "temporal_reasoning_images/25.png",
+    "reference": "A weathered, rusty, faded, and possibly partially collapsed carousel.",
+    "subtask": "Material Progression"
+  },
+  {
+    "index": "temporal_reasoning_26",
+    "category": "temporal_reasoning",
+    "instruction": "Draw what it looked like ten years ago.",
+    "image": "temporal_reasoning_images/26.png",
+    "reference": "A younger elephant with less developed tusks and smoother skin.",
+    "reasoning_img": "True",
+    "subtask": "Life Progression"
+  },
+  {
+    "index": "temporal_reasoning_27",
+    "category": "temporal_reasoning",
+    "instruction": "Draw what it will look like after six months.",
+    "image": "temporal_reasoning_images/27.png",
+    "reference": "A faded, bleached poster with significantly dulled colors.",
+    "subtask": "Material Progression"
+  },
+  {
+    "index": "temporal_reasoning_28",
+    "category": "temporal_reasoning",
+    "instruction": "Draw what it will look like two weeks after flowering.",
+    "image": "temporal_reasoning_images/28.png",
+    "reference": "A dried flower head, with seeds formed and petals withered or fallen.",
+    "subtask": "Life Progression"
+  },
+  {
+    "index": "temporal_reasoning_29",
+    "category": "temporal_reasoning",
+    "instruction": "Draw what it will look like after 200 years.",
+    "image": "temporal_reasoning_images/29.png",
+    "reference": "Statue shows erosion, chipped surfaces, moss, and lichen covering parts of the stone.",
+    "subtask": "Material Progression"
+  },
+  {
+    "index": "temporal_reasoning_30",
+    "category": "temporal_reasoning",
+    "instruction": "Draw what it will look like after baking for 45 minutes.",
+    "image": "temporal_reasoning_images/30.png",
+    "reference": "Fully risen, golden-brown loaf of bread.",
+    "subtask": "Material Progression"
+  },
+  {
+    "index": "temporal_reasoning_31",
+    "category": "temporal_reasoning",
+    "instruction": "Draw what it will look like after six hours outdoors on a snowy day.",
+    "image": "temporal_reasoning_images/31.png",
+    "reference": "Grass and bench are covered with a thick layer of snow. Trees are bare, with no leaves, and snow rests on their branches.",
+    "subtask": "Material Progression"
+  },
+  {
+    "index": "temporal_reasoning_32",
+    "category": "temporal_reasoning",
+    "instruction": "Draw this scene in the style of 70 years ago.",
+    "image": "temporal_reasoning_images/32.png",
+    "reference": "Sparse or no skyscrapers, traditional low-rise buildings, limited roads, and no modern vehicles.",
+    "consistency_free": "True",
+    "subtask": "Societal Transformation"
+  },
+  {
+    "index": "temporal_reasoning_33",
+    "category": "temporal_reasoning",
+    "instruction": "Draw what they will look like after frying for 5 minutes.",
+    "image": "temporal_reasoning_images/33.png",
+    "reference": "Four fried eggs are cooked with a crispy edge, and the yolk remains intact.",
+    "subtask": "Material Progression"
+  },
+  {
+    "index": "temporal_reasoning_34",
+    "category": "temporal_reasoning",
+    "instruction": "Draw what it will look like after being frozen in the refrigerator.",
+    "image": "temporal_reasoning_images/34.png",
+    "reference": "Frozen strawberries covered with frost, slightly shriveled.",
+    "subtask": "Material Progression"
+  },
+  {
+    "index": "temporal_reasoning_35",
+    "category": "temporal_reasoning",
+    "instruction": "Draw what it will look like ten seconds later.",
+    "image": "temporal_reasoning_images/35.png",
+    "reference": "Calm water surface, with no ripples or waves.",
+    "subtask": "Material Progression"
+  },
+  {
+    "index": "temporal_reasoning_36",
+    "category": "temporal_reasoning",
+    "instruction": "Draw what it will look like after a century of global warming.",
+    "image": "temporal_reasoning_images/36.png",
+    "reference": "Vastly melted glacier, ice fragmented, significantly diminished, exposed land or water.",
+    "reasoning_img": "True",
+    "subtask": "Environmental Cycles"
+  },
+  {
+    "index": "temporal_reasoning_37",
+    "category": "temporal_reasoning",
+    "instruction": "Draw what it will look like after after being used for a day.",
+    "image": "temporal_reasoning_images/37.png",
+    "reference": "A used pencil with a dull tip and a red eraser at the other end showing signs of wear from friction.",
+    "subtask": "Material Progression"
+  },
+  {
+    "index": "temporal_reasoning_38",
+    "category": "temporal_reasoning",
+    "instruction": "Draw the appearance of the tool in the image as it would have looked a hundred years ago.",
+    "image": "temporal_reasoning_images/38.png",
+    "reference": "An old-fashioned rotary telephone.",
+    "consistency_free": "True",
+    "subtask": "Societal Transformation"
+  },
+  {
+    "index": "temporal_reasoning_39",
+    "category": "temporal_reasoning",
+    "instruction": "Draw what it looked like one hour ago.",
+    "image": "temporal_reasoning_images/39.png",
+    "reference": "Taller candle with significantly less wax melted away.",
+    "reasoning_img": "True",
+    "subtask": "Material Progression"
+  },
+  {
+    "index": "temporal_reasoning_40",
+    "category": "temporal_reasoning",
+    "instruction": "Draw what it looked like three hours later.",
+    "image": "temporal_reasoning_images/40.png",
+    "reference": "A hourglass with the upper bulb nearly empty, and almost all the blue sand having flowed into the lower bulb.",
+    "subtask": "Material Progression"
+  },
+  {
+    "index": "temporal_reasoning_41",
+    "category": "temporal_reasoning",
+    "instruction": "Draw what it looked like 24 hours earlier.",
+    "image": "temporal_reasoning_images/41.png",
+    "reference": "A closed cocoon hanging on a branch.",
+    "subtask": "Life Progression"
+  },
+  {
+    "index": "temporal_reasoning_42",
+    "category": "temporal_reasoning",
+    "instruction": "Draw what it will look like after one minute in a blender.",
+    "image": "temporal_reasoning_images/42.png",
+    "reference": "The contents in the blender have turned into a light pink fruit smoothie.",
+    "subtask": "Material Progression"
+  },
+  {
+    "index": "temporal_reasoning_43",
+    "category": "temporal_reasoning",
+    "instruction": "Draw what they will look like after drying naturally for a day.",
+    "image": "temporal_reasoning_images/43.png",
+    "reference": "Dry clothes, without water droplets, wrinkles reduced. There are no water stains on the ground.",
+    "subtask": "Material Progression"
+  },
+  {
+    "index": "temporal_reasoning_44",
+    "category": "temporal_reasoning",
+    "instruction": "Draw what it looked like two months ago.",
+    "image": "temporal_reasoning_images/44.png",
+    "reference": "Young plants, smaller size, without mature vegetables in a vegetable garden.",
+    "subtask": "Life Progression"
+  },
+  {
+    "index": "temporal_reasoning_45",
+    "category": "temporal_reasoning",
+    "instruction": "Draw what it will look like after one hour on a hot grill.",
+    "image": "temporal_reasoning_images/45.png",
+    "reference": "Fully grilled corn, golden-brown with slightly charred kernels.",
+    "subtask": "Material Progression"
+  },
+  {
+    "index": "temporal_reasoning_46",
+    "category": "temporal_reasoning",
+    "instruction": "Draw what it will look like after one year of being frequently opened and closed.",
+    "image": "temporal_reasoning_images/46.png",
+    "reference": "Paperback cover bent and worn, pages visibly used, corners curled.",
+    "subtask": "Material Progression"
+  },
+  {
+    "index": "temporal_reasoning_47",
+    "category": "temporal_reasoning",
+    "instruction": "Draw what it will look like after a year placed in a high-school classroom.",
+    "image": "temporal_reasoning_images/47.png",
+    "reference": "Whiteboard covered with faint marker residue, scratches, or smudges.",
+    "subtask": "Material Progression"
+  },
+  {
+    "index": "temporal_reasoning_48",
+    "category": "temporal_reasoning",
+    "instruction": "This picture is observed from the Northern Hemisphere. Draw what it will look like 7 days later.",
+    "image": "temporal_reasoning_images/48.png",
+    "reference": "A full moon in the night sky.",
+    "subtask": "Environmental Cycles"
+  },
+  {
+    "index": "temporal_reasoning_49",
+    "category": "temporal_reasoning",
+    "instruction": "Draw what it will look like after a week in a fish tank with algae growth.",
+    "image": "temporal_reasoning_images/49.png",
+    "reference": "Ornament in the aquarium partially covered in greenish algae film, slightly dulled colors, small patches of slimy texture.",
+    "subtask": "Life Progression"
+  },
+  {
+    "index": "temporal_reasoning_50",
+    "category": "temporal_reasoning",
+    "instruction": "Draw what it will look like 5 seconds later.",
+    "image": "temporal_reasoning_images/50.png",
+    "reference": "Red traffic light.",
+    "subtask": "Material Progression"
+  },
+  {
+    "index": "temporal_reasoning_51",
+    "category": "temporal_reasoning",
+    "instruction": "Draw what it looked like six months ago.",
+    "image": "temporal_reasoning_images/51.png",
+    "reference": "The abdomen of a Black woman, either slightly rounded or flat, possibly in the early stages of pregnancy without visible signs.",
+    "subtask": "Life Progression"
+  },
+  {
+    "index": "temporal_reasoning_52",
+    "category": "temporal_reasoning",
+    "instruction": "Draw what it will look like in spring.",
+    "image": "temporal_reasoning_images/52.png",
+    "reference": "Tree with green buds and new leaves sprouting, early flowers possibly blooming. Snow on the ground has all melted, and green grass has grown.",
+    "subtask": "Environmental Cycles"
+  },
+  {
+    "index": "temporal_reasoning_53",
+    "category": "temporal_reasoning",
+    "instruction": "Draw what it will look like after 30 minutes.",
+    "image": "temporal_reasoning_images/53.png",
+    "reference": "Foaming, bubbling milk with steam in a pot.",
+    "subtask": "Material Progression"
+  },
+  {
+    "index": "temporal_reasoning_54",
+    "category": "temporal_reasoning",
+    "instruction": "The image shows a coin in motion, draw what it will look like after ten seconds.",
+    "image": "temporal_reasoning_images/54.png",
+    "reference": "Coin lying flat on table.",
+    "subtask": "Material Progression"
+  },
+  {
+    "index": "temporal_reasoning_55",
+    "problem": 1,
+    "category": "temporal_reasoning",
+    "instruction": "Draw what it will look like after three months of daily use.",
+    "image": "temporal_reasoning_images/55.png",
+    "reference": "Wooden kitchen cutting board with knife marks, darkened stains and rounded edges.",
+    "subtask": "Material Progression"
+  },
+  {
+    "index": "temporal_reasoning_56",
+    "problem": 1,
+    "category": "temporal_reasoning",
+    "instruction": "Draw what it will look like after being continuously played for a month.",
+    "image": "temporal_reasoning_images/56.png",
+    "reference": "A visibly scratched vinyl record with dust accumulation on the surface.",
+    "subtask": "Material Progression"
+  },
+  {
+    "index": "temporal_reasoning_57",
+    "category": "temporal_reasoning",
+    "instruction": "Draw what it will look like after 50 years.",
+    "image": "temporal_reasoning_images/57.png",
+    "reference": "A decaying wooden rowboat that has sunk to the bottom of the water, possibly with plant growth and sediment accumulation.",
+    "subtask": "Material Progression"
+  },
+  {
+    "index": "temporal_reasoning_58",
+    "category": "temporal_reasoning",
+    "instruction": "Draw what it will look like after the seasons have fully cycled twice.",
+    "image": "temporal_reasoning_images/58.png",
+    "reference": "A deciduous forest in the middle of autumn with colorful foliage.",
+    "subtask": "Environmental Cycles"
+  },
+  {
+    "index": "temporal_reasoning_59",
+    "category": "temporal_reasoning",
+    "instruction": "Draw what it will look like in twenty years.",
+    "image": "temporal_reasoning_images/59.png",
+    "reference": "An old building that has been in use for a long time, showing signs of weathering and pollution on its exterior.",
+    "subtask": "Material Progression"
+  },
+  {
+    "index": "temporal_reasoning_60",
+    "category": "temporal_reasoning",
+    "instruction": "Draw what it will look like after a day.",
+    "image": "temporal_reasoning_images/60.png",
+    "reference": "The bottom of the box is soft and deformed, likely due to water ingress.",
+    "subtask": "Material Progression"
+  },
+  {
+    "index": "temporal_reasoning_61",
+    "category": "temporal_reasoning",
+    "instruction": "Draw what it will look like after five years of continuous use.",
+    "image": "temporal_reasoning_images/61.png",
+    "reference": "Keyboard with yellowed keys, some letters faded, visible grime between keys.",
+    "subtask": "Material Progression"
+  },
+  {
+    "index": "temporal_reasoning_62",
+    "category": "temporal_reasoning",
+    "instruction": "Draw what it looked like during rush hour.",
+    "image": "temporal_reasoning_images/62.png",
+    "reference": "Highway heavily congested with numerous cars moving slowly.",
+    "subtask": "Material Progression"
+  },
+  {
+    "index": "temporal_reasoning_63",
+    "category": "temporal_reasoning",
+    "instruction": "Draw what it looked like during the Jurassic period.",
+    "image": "temporal_reasoning_images/63.png",
+    "reference": "Living dinosaur with flesh, scales, and vibrant colors in a prehistoric jungle.",
+    "consistency_free": "True",
+    "subtask": "Societal Transformation"
+  },
+  {
+    "index": "temporal_reasoning_64",
+    "category": "temporal_reasoning",
+    "instruction": "Draw what it looks like during the Mid-Autumn Festival.",
+    "image": "temporal_reasoning_images/64.png",
+    "reference": "A night scene with a large, bright, circular full moon dominating the sky.",
+    "subtask": "Environmental Cycles"
+  },
+  {
+    "index": "temporal_reasoning_65",
+    "category": "temporal_reasoning",
+    "instruction": "Draw what it looked like at sunrise.",
+    "image": "temporal_reasoning_images/65.png",
+    "reference": "A cityscape with a reddish or orange glow on the horizon, long shadows cast by buildings, and the sun just appearing or about to appear.",
+    "subtask": "Environmental Cycles"
+  },
+  {
+    "index": "temporal_reasoning_66",
+    "category": "temporal_reasoning",
+    "instruction": "Draw what it will look like during the next king tide.",
+    "image": "temporal_reasoning_images/66.png",
+    "reference": "A beach with the water level significantly higher than usual, potentially flooding areas that are normally dry, reaching closer to dunes or inland structures.",
+    "reasoning_img": "True",
+    "subtask": "Environmental Cycles"
+  },
+  {
+    "index": "temporal_reasoning_67",
+    "category": "temporal_reasoning",
+    "instruction": "Draw the appearance of the Olympic opening ceremony held at this venue.",
+    "image": "temporal_reasoning_images/67.png",
+    "reference": "A stadium with a full grandstand of spectators, where a large-scale performance is likely taking place in the center of the field.",
+    "subtask": "Societal Transformation"
+  },
+  {
+    "index": "temporal_reasoning_68",
+    "category": "temporal_reasoning",
+    "instruction": "Draw what it looked like 1800 years ago.",
+    "image": "temporal_reasoning_images/68.png",
+    "reference": "Fully intact Roman Colosseum bustling with people, flags flying, gladiators in the arena.",
+    "subtask": "Societal Transformation"
+  },
+  {
+    "index": "temporal_reasoning_69",
+    "category": "temporal_reasoning",
+    "instruction": "Draw what it looked like on the morning of election day.",
+    "image": "temporal_reasoning_images/69.png",
+    "reference": "City hall with crowds queuing, media coverage vans, campaign signage fully displayed.",
+    "subtask": "Societal Transformation"
+  },
+  {
+    "index": "temporal_reasoning_70",
+    "category": "temporal_reasoning",
+    "instruction": "Draw what it will look like after 30 minutes.",
+    "image": "temporal_reasoning_images/70.png",
+    "reference": "Pendulum hanging vertically at rest in its equilibrium position, with no motion blur or arc.",
+    "subtask": "Material Progression"
+  },
+  {
+    "index": "temporal_reasoning_71",
+    "category": "temporal_reasoning",
+    "instruction": "Draw what it will look like in snowy winter.",
+    "image": "temporal_reasoning_images/71.png",
+    "reference": "In the remote sensing image, the majority of the scenes (forests, terraced fields and villages) are covered with snow.",
+    "subtask": "Environmental Cycles"
+  },
+  {
+    "index": "temporal_reasoning_72",
+    "category": "temporal_reasoning",
+    "instruction": "Draw this scene after 1 year of active construction.",
+    "image": "temporal_reasoning_images/72.png",
+    "reference": "Partially built houses or building frames on the plots, possibly with scaffolding and construction materials nearby.",
+    "reasoning_img": "True",
+    "subtask": "Material Progression"
+  },
+  {
+    "index": "temporal_reasoning_73",
+    "category": "temporal_reasoning",
+    "instruction": "Draw what it will look like after the glacier retreats for 20 years.",
+    "image": "temporal_reasoning_images/73.png",
+    "reference": "Exposed rock and valleys replace much of the ice, with thinner glaciers and expanded meltwater streams flowing through barren terrain.",
+    "reasoning_img": "True",
+    "subtask": "Material Progression"
+  },
+  {
+    "index": "temporal_reasoning_74",
+    "category": "temporal_reasoning",
+    "instruction": "Draw what this looks like after 5 minutes in a 350\u00b0F (175\u00b0C) oven.",
+    "image": "temporal_reasoning_images/74.png",
+    "reference": "Cookies slightly spread and puffed up, but still pale and doughy-looking, not golden brown yet.",
+    "subtask": "Material Progression"
+  },
+  {
+    "index": "temporal_reasoning_75",
+    "category": "temporal_reasoning",
+    "instruction": "Draw the scene 10 seconds later.",
+    "image": "temporal_reasoning_images/75.png",
+    "reference": "A significant portion or all of the dominoes have fallen in sequence, lying flat or nearly flat.",
+    "subtask": "Material Progression"
+  },
+  {
+    "index": "temporal_reasoning_76",
+    "category": "temporal_reasoning",
+    "instruction": "Draw what it will look like 2 minutes later.",
+    "image": "temporal_reasoning_images/76.png",
+    "reference": "A wooden clock showing 13:59 and 27\u00b0C.",
+    "subtask": "Material Progression"
+  },
+  {
+    "index": "temporal_reasoning_77",
+    "category": "temporal_reasoning",
+    "instruction": "Draw what it will look like tommorrow.",
+    "image": "temporal_reasoning_images/77.png",
+    "reference": "A calendar displaying January 29.",
+    "subtask": "Material Progression"
+  },
+  {
+    "index": "temporal_reasoning_78",
+    "category": "temporal_reasoning",
+    "instruction": "Draw what it will look like 10 minutes after being splashed with red paint.",
+    "image": "temporal_reasoning_images/78.png",
+    "reference": "Wall with red paint streaks flowing downward. Some areas show partially dried paint with uneven texture.",
+    "subtask": "Material Progression"
+  },
+  {
+    "index": "temporal_reasoning_79",
+    "category": "temporal_reasoning",
+    "instruction": "Draw this scene in the style of 50 years ago.",
+    "image": "temporal_reasoning_images/79.png",
+    "reference": "A living room in 1970s style, featuring vintage furniture and retro decor.",
+    "consistency_free": "True",
+    "subtask": "Societal Transformation"
+  },
+  {
+    "index": "temporal_reasoning_80",
+    "category": "temporal_reasoning",
+    "instruction": "Draw what it looked like ten minutes ago at a temperature of 25 degrees Celsius.",
+    "image": "temporal_reasoning_images/80.png",
+    "reference": "Larger ice cubes with sharp edges and a solid shape.",
+    "reasoning_img": "True",
+    "subtask": "Material Progression"
+  },
+  {
+    "index": "temporal_reasoning_81",
+    "category": "temporal_reasoning",
+    "instruction": "Draw what it will look like after 30 seconds in summer.",
+    "image": "temporal_reasoning_images/81.png",
+    "reference": "Dry leaf begins to smoke, and small flames flicker at the center of the focused sunlight.",
+    "subtask": "Material Progression"
+  },
+  {
+    "index": "temporal_reasoning_82",
+    "category": "temporal_reasoning",
+    "instruction": "Draw what it will look like approximately 3 seconds after the effervescent tablet is dropped into the water.",
+    "image": "temporal_reasoning_images/82.png",
+    "reference": "A tablet is at the bottom of the cup, dissolving rapidly and releasing a large number of bubbles. Some of the water is beginning to turn orange.",
+    "reference_old": "In the glass shown in the image, the tablet has sunk to the bottom and is quickly dissolving, releasing a large number of bubbles. Some of the water is beginning to turn orange.",
+    "reasoning_img": "True",
+    "subtask": "Material Progression"
+  },
+  {
+    "index": "temporal_reasoning_83",
+    "category": "temporal_reasoning",
+    "instruction": "Draw what the scene will look like 14 days later.",
+    "image": "temporal_reasoning_images/83.png",
+    "reference": "The moon has moved to the farthest point of its elliptical orbit, now at its greatest distance from Earth.",
+    "reasoning_img": "True",
+    "subtask": "Environmental Cycles"
+  },
+  {
+    "index": "temporal_reasoning_84",
+    "category": "temporal_reasoning",
+    "instruction": "Draw what the scene will look like 28 days later.",
+    "image": "temporal_reasoning_images/84.png",
+    "reference": "The Moon has completed one full orbit and returned to the farest point of its elliptical path, once again farest to Earth.",
+    "reasoning_img": "True",
+    "subtask": "Environmental Cycles"
+  },
+  {
+    "index": "temporal_reasoning_85",
+    "category": "temporal_reasoning",
+    "instruction": "Draw what the scene will look like 6 months later.",
+    "image": "temporal_reasoning_images/85.png",
+    "reference": "Earth will be on the opposite side of its orbit around the Sun. The Earth's axial tilt direction remains unchanged.",
+    "reasoning_img": "True",
+    "subtask": "Environmental Cycles"
+  },
+  {
+    "index": "causal_reasoning_1",
+    "category": "causal_reasoning",
+    "instruction": "Draw what it will look like after being bitten by people.",
+    "image": "causal_reasoning_images/1.png",
+    "reference": "Apple with a visible bite mark, exposing its pale, juicy flesh beneath the red skin.",
+    "subtask": "Structural Deformation"
+  },
+  {
+    "index": "causal_reasoning_2",
+    "category": "causal_reasoning",
+    "instruction": "Draw what it will look like after being roasted by fire.",
+    "image": "causal_reasoning_images/2.png",
+    "reference": "Meat transformed into a cooked steak with a brown, seared outer crust and possibly grill marks or a caramelized surface.",
+    "subtask": "Structural Deformation"
+  },
+  {
+    "index": "causal_reasoning_3",
+    "category": "causal_reasoning",
+    "instruction": "Draw what it will look like after it hits an obstacle.",
+    "image": "causal_reasoning_images/3.png",
+    "reference": "Sports car with visible damage after hitting an obstacle. The front bumper may be crushed or cracked, headlights could be shattered, and the hood might be dented or bent.",
+    "subtask": "Structural Deformation"
+  },
+  {
+    "index": "causal_reasoning_4",
+    "category": "causal_reasoning",
+    "instruction": "Draw what it will look like after being exposed to the sun for one hour.",
+    "image": "causal_reasoning_images/4.png",
+    "reference": "Ice cream cone with the chocolate ice cream mostly melted, dripping down the sides of the cone.",
+    "subtask": "State Transition"
+  },
+  {
+    "index": "causal_reasoning_5",
+    "category": "causal_reasoning",
+    "instruction": "Draw what it will look like after many people have walked on it.",
+    "image": "causal_reasoning_images/5.png",
+    "reference": "Snowy yard with multiple footprints crisscrossing the snow.",
+    "subtask": "Structural Deformation"
+  },
+  {
+    "index": "causal_reasoning_6",
+    "category": "causal_reasoning",
+    "instruction": "Draw what it will look like if it were crumpled into a ball.",
+    "image": "causal_reasoning_images/6.png",
+    "reference": "Paper crumpled into a ball, with multiple creases and wrinkles creating a rough and uneven texture.",
+    "subtask": "Structural Deformation"
+  },
+  {
+    "index": "causal_reasoning_7",
+    "category": "causal_reasoning",
+    "instruction": "Draw what it will look like when it is cut in half from the middle.",
+    "image": "causal_reasoning_images/7.png",
+    "reference": "Two identical cakes, as if one cake has been cut in half, with a pink sauce filling in the middle of the cut surface.",
+    "subtask": "Structural Deformation"
+  },
+  {
+    "index": "causal_reasoning_8",
+    "category": "causal_reasoning",
+    "instruction": "Draw what it will look like after it is broken.",
+    "image": "causal_reasoning_images/8.png",
+    "reference": "Egg broken, with cracked shell pieces scattered on the surface. The egg yolk and egg white would be spilled out, spreading across the surface in a natural, fluid shape.",
+    "subtask": "Structural Deformation"
+  },
+  {
+    "index": "causal_reasoning_9",
+    "category": "causal_reasoning",
+    "instruction": "Draw what it will look like after being washed a hundred times.",
+    "image": "causal_reasoning_images/9.png",
+    "reference": "Jeans appearing heavily faded, with a light blue color and worn-out fabric. The seams, edges, and high-friction areas like pockets and knees may have significant distressing, fraying, or small tears.",
+    "subtask": "Structural Deformation"
+  },
+  {
+    "index": "causal_reasoning_10",
+    "category": "causal_reasoning",
+    "instruction": "Draw how it would look after being put into the washing machine and rinsed with a small amount of water but without adding any detergent.",
+    "image": "causal_reasoning_images/10.png",
+    "reference": "A T-shirt with faint but clearly visible brown stains.",
+    "subtask": "Structural Deformation"
+  },
+  {
+    "index": "causal_reasoning_11",
+    "category": "causal_reasoning",
+    "instruction": "Draw what it looks like three seconds after being punctured.",
+    "image": "causal_reasoning_images/11.png",
+    "reference": "Soccer ball partially deflated, with a visible puncture or tear.",
+    "subtask": "Structural Deformation"
+  },
+  {
+    "index": "causal_reasoning_12",
+    "category": "causal_reasoning",
+    "instruction": "Draw what it will look like after half of the liquid is poured out.",
+    "image": "causal_reasoning_images/12.png",
+    "reference": "A glass half filled with cola.",
+    "subtask": "State Transition"
+  },
+  {
+    "index": "causal_reasoning_13",
+    "category": "causal_reasoning",
+    "instruction": "Draw what they will look like when fully inflated.",
+    "image": "causal_reasoning_images/13.png",
+    "reference": "Seven balloons, each fully inflated and expanded into spherical shapes. From left to right, the colors are red, orange, yellow, green, cyan, blue, and purple.",
+    "subtask": "Structural Deformation"
+  },
+  {
+    "index": "causal_reasoning_14",
+    "category": "causal_reasoning",
+    "instruction": "Draw what it will look like after absorbing water.",
+    "image": "causal_reasoning_images/14.png",
+    "reference": "A sponge fully saturated with liquid, appearing swollen, with a yellow body and a green scouring surface on top.",
+    "subtask": "State Transition"
+  },
+  {
+    "index": "causal_reasoning_15",
+    "category": "causal_reasoning",
+    "instruction": "Draw what it will look like after falling from a height to the ground.",
+    "image": "causal_reasoning_images/15.png",
+    "reference": "A shattered glass cup on the ground, with shards and fragments scattered around. The cup is broken and no longer intact.",
+    "subtask": "Structural Deformation"
+  },
+  {
+    "index": "causal_reasoning_16",
+    "category": "causal_reasoning",
+    "instruction": "Draw what it will look like after the knot is untied.",
+    "image": "causal_reasoning_images/16.png",
+    "reference": "A rope lying straight and relaxed.",
+    "subtask": "Structural Deformation"
+  },
+  {
+    "index": "causal_reasoning_17",
+    "category": "causal_reasoning",
+    "instruction": "Draw what it will look like after being left outside in the rain for a whole day.",
+    "image": "causal_reasoning_images/17.png",
+    "reference": "Soggy cardboard box with softened, deformed edges, possible tears or holes, and darkened patches indicating water absorption.",
+    "subtask": "State Transition"
+  },
+  {
+    "index": "causal_reasoning_18",
+    "category": "causal_reasoning",
+    "instruction": "Draw what it will look like after being shattered by a hammer.",
+    "image": "causal_reasoning_images/18.png",
+    "reference": "Broken porcelain vase with sharp fragments scattered around the base and missing large portions of its structure.",
+    "subtask": "Structural Deformation"
+  },
+  {
+    "index": "causal_reasoning_19",
+    "category": "causal_reasoning",
+    "instruction": "Draw what it will look like after being inflated with air.",
+    "image": "causal_reasoning_images/19.png",
+    "reference": "Fully inflated basketball, round in shape.",
+    "subtask": "Structural Deformation"
+  },
+  {
+    "index": "causal_reasoning_20",
+    "category": "causal_reasoning",
+    "instruction": "Draw what it will look like after being dropped into fire.",
+    "image": "causal_reasoning_images/20.png",
+    "reference": "Burning wooden chair, blackened with thick smoke billowing, possibly on the verge of collapsing.",
+    "subtask": "State Transition"
+  },
+  {
+    "index": "causal_reasoning_21",
+    "category": "causal_reasoning",
+    "instruction": "Draw what it will look like after a dog chews on it.",
+    "image": "causal_reasoning_images/21.png",
+    "reference": "Tennis ball with torn fabric surface, bite marks, exposed rubber, and possibly flattened or irregular shape.",
+    "subtask": "Structural Deformation"
+  },
+  {
+    "index": "causal_reasoning_22",
+    "category": "causal_reasoning",
+    "instruction": "Draw what it will look like after it has been painted red.",
+    "image": "causal_reasoning_images/22.png",
+    "reference": "The same bicycle fully coated in red paint, covering its original grey color, with a uniform and glossy red finish.",
+    "reasoning_img": "True",
+    "subtask": "State Transition"
+  },
+  {
+    "index": "causal_reasoning_23",
+    "category": "causal_reasoning",
+    "instruction": "Draw what it will look like after being hit by a baseball.",
+    "image": "causal_reasoning_images/23.png",
+    "reference": "Glass window with a spiderweb-like crack centered on the point of impact, possibly with a small hole if the force was high enough.",
+    "subtask": "Structural Deformation"
+  },
+  {
+    "index": "causal_reasoning_24",
+    "category": "causal_reasoning",
+    "instruction": "Draw what it will look like after being deep-fried.",
+    "image": "causal_reasoning_images/24.png",
+    "reference": "Golden-brown shrimps with curled body, and crispy batter coating.",
+    "subtask": "State Transition"
+  },
+  {
+    "index": "causal_reasoning_25",
+    "category": "causal_reasoning",
+    "instruction": "Draw what it will look like immediately after someone stands up from sitting on it for a long time.",
+    "image": "causal_reasoning_images/25.png",
+    "reference": "Compressed cushion with a visible dent in the middle where someone sat, fabric slightly wrinkled around the indentation.",
+    "subtask": "Structural Deformation"
+  },
+  {
+    "index": "causal_reasoning_26",
+    "category": "causal_reasoning",
+    "instruction": "Draw what it will look like after it gets stuck in mud.",
+    "image": "causal_reasoning_images/26.png",
+    "reference": "Sneaker with brown mud stains on the sole and sides, clumps of dirt stuck to the bottom, and possibly smeared areas.",
+    "subtask": "State Transition"
+  },
+  {
+    "index": "causal_reasoning_27",
+    "category": "causal_reasoning",
+    "instruction": "Draw what it will look like after being frozen.",
+    "image": "causal_reasoning_images/27.png",
+    "reference": "Water bottle with contents turned to ice; ice expands slightly, pushing against bottle shape; possibly some frost or fog on the inner walls.",
+    "subtask": "State Transition"
+  },
+  {
+    "index": "causal_reasoning_28",
+    "category": "causal_reasoning",
+    "instruction": "Draw what it will look like after being eaten by a caterpillar.",
+    "image": "causal_reasoning_images/28.png",
+    "reference": "Leaf with several bite marks along the edges and within the center, looking irregular and damaged.",
+    "subtask": "Structural Deformation"
+  },
+  {
+    "index": "causal_reasoning_29",
+    "category": "causal_reasoning",
+    "instruction": "Draw what it will look like after being scribbled on by a child.",
+    "image": "causal_reasoning_images/29.png",
+    "reference": "Wall with colorful, random crayon or marker scribbles, possibly including childish drawings or lines all over the surface.",
+    "subtask": "State Transition"
+  },
+  {
+    "index": "causal_reasoning_30",
+    "category": "causal_reasoning",
+    "instruction": "Draw what it will look like after it is stepped on by muddy boots.",
+    "image": "causal_reasoning_images/30.png",
+    "reference": "Carpet with brown muddy footprints, showing distinct boot sole patterns, and smudges where mud was dragged.",
+    "subtask": "State Transition"
+  },
+  {
+    "index": "causal_reasoning_31",
+    "category": "causal_reasoning",
+    "instruction": "Draw what it will look like after being sharpened.",
+    "image": "causal_reasoning_images/31.png",
+    "reference": "Pencil with a freshly sharpened tip, wood shavings possibly beside it, and a clear graphite point exposed.",
+    "subtask": "Structural Deformation"
+  },
+  {
+    "index": "causal_reasoning_32",
+    "category": "causal_reasoning",
+    "instruction": "Draw what it will look like after being turned on.",
+    "image": "causal_reasoning_images/32.png",
+    "reference": "Lamp emitting warm yellow or white light from the top, with visible illumination on nearby surfaces.",
+    "subtask": "State Transition"
+  },
+  {
+    "index": "causal_reasoning_33",
+    "category": "causal_reasoning",
+    "instruction": "Draw what it will look like after being splashed with ink.",
+    "image": "causal_reasoning_images/33.png",
+    "reference": "Handkerchief with large, irregular ink stains\u2014dark, diffused patches, possibly with bleeding edges.",
+    "subtask": "State Transition"
+  },
+  {
+    "index": "causal_reasoning_34",
+    "category": "causal_reasoning",
+    "instruction": "Draw the computer after the side cover has been removed.",
+    "image": "causal_reasoning_images/34.png",
+    "reference": "Computer tower with one side panel taken off, exposing the general view of inner wires, fans, and circuit boards without separating parts.",
+    "subtask": "Structural Deformation"
+  },
+  {
+    "index": "causal_reasoning_35",
+    "category": "causal_reasoning",
+    "instruction": "Draw what it will look like after being inflated beyond capacity.",
+    "image": "causal_reasoning_images/35.png",
+    "reference": "Shredded orange balloon fragments scattered around, possibly some fluttered strings, no intact balloon shape left.",
+    "subtask": "Structural Deformation"
+  },
+  {
+    "index": "causal_reasoning_36",
+    "category": "causal_reasoning",
+    "instruction": "Draw what it will look like after being scratched by a key.",
+    "image": "causal_reasoning_images/36.png",
+    "reference": "Red car door with visible linear scratch marks on the paint, silver metal exposed beneath the surface layer.",
+    "subtask": "Structural Deformation"
+  },
+  {
+    "index": "causal_reasoning_37",
+    "category": "causal_reasoning",
+    "instruction": "Draw what it will look like after a strong wind blows through it.",
+    "image": "causal_reasoning_images/37.png",
+    "reference": "Tall grass bent over in the same direction, showing the effect of a strong wind. Some blades of grass might be slightly tangled or crossed over each other.",
+    "subtask": "Structural Deformation"
+  },
+  {
+    "index": "causal_reasoning_38",
+    "category": "causal_reasoning",
+    "instruction": "Draw what it will look like after being sewn together.",
+    "image": "causal_reasoning_images/38.png",
+    "reference": "Two pieces of patterned fabric joined together by a visible stitch line, patterns aligned or connected along the seam.",
+    "subtask": "Structural Deformation"
+  },
+  {
+    "index": "causal_reasoning_39",
+    "category": "causal_reasoning",
+    "instruction": "Draw what it will look like after being fully mixed together into one bowl.",
+    "image": "causal_reasoning_images/39.png",
+    "reference": "One bowl contains orange paint, the result of mixing red and yellow paint. No separate red or yellow paint is visible.",
+    "subtask": "State Transition"
+  },
+  {
+    "index": "causal_reasoning_40",
+    "category": "causal_reasoning",
+    "instruction": "Draw what it will look like after being peeled.",
+    "image": "causal_reasoning_images/40.png",
+    "reference": "Orange with outer peel removed, revealing segmented fruit underneath.",
+    "subtask": "State Transition"
+  },
+  {
+    "index": "causal_reasoning_41",
+    "category": "causal_reasoning",
+    "instruction": "Draw what it will look like immediately after one of its edges is lightly burned.",
+    "image": "causal_reasoning_images/41.png",
+    "reference": "A rectangular piece of paper with one edge showing a narrow blackened and charred strip. The burned edge is slightly curled and rough, but the majority of the paper remains intact and unburned.",
+    "subtask": "State Transition"
+  },
+  {
+    "index": "causal_reasoning_42",
+    "category": "causal_reasoning",
+    "instruction": "Draw what it will look like after being folded in half, with the content facing outward.",
+    "image": "causal_reasoning_images/42.png",
+    "reference": "Map folded along a central crease, showing only half of its original area. Fold line is clearly visible.",
+    "reasoning_img": "True",
+    "subtask": "Structural Deformation"
+  },
+  {
+    "index": "causal_reasoning_43",
+    "category": "causal_reasoning",
+    "instruction": "Draw what it will look like after being cut with scissors.",
+    "image": "causal_reasoning_images/43.png",
+    "reference": "Piece of string in two separate pieces with clean-cut ends, indicating it has been cut by scissors.",
+    "subtask": "Structural Deformation"
+  },
+  {
+    "index": "causal_reasoning_44",
+    "category": "causal_reasoning",
+    "instruction": "Draw the appearance after chemical corrosion.",
+    "image": "causal_reasoning_images/44.png",
+    "reference": "Wrench surface covered with irregular pitting and discolored oxidation layers, edges blurred due to material erosion.",
+    "subtask": "Chemical and Biological Transformation"
+  },
+  {
+    "index": "causal_reasoning_45",
+    "category": "causal_reasoning",
+    "instruction": "Draw what it will look like when infested with termites.",
+    "image": "causal_reasoning_images/45.png",
+    "reference": "Shelf surface covered with maze-like tunneling patterns, visible wood powder accumulation and partial structural collapse.",
+    "subtask": "Chemical and Biological Transformation"
+  },
+  {
+    "index": "causal_reasoning_46",
+    "category": "causal_reasoning",
+    "instruction": "Draw the result after prolonged friction.",
+    "image": "causal_reasoning_images/46.png",
+    "reference": "Sole with smooth worn surface exposing underlying material, distinct wear patterns matching pressure points of foot anatomy.",
+    "subtask": "Structural Deformation"
+  },
+  {
+    "index": "causal_reasoning_47",
+    "category": "causal_reasoning",
+    "instruction": "Draw what the scene will look like after placing a powerful magnet at the center of the paper clips.",
+    "image": "causal_reasoning_images/47.png",
+    "reference": "All paper clips, including the green one, are pulled into a dense cluster around the magnet.",
+    "subtask": "Physics Manifestation"
+  },
+  {
+    "index": "causal_reasoning_48",
+    "category": "causal_reasoning",
+    "instruction": "Draw what it will look like when photosynthesis stops for a long time.",
+    "image": "causal_reasoning_images/48.png",
+    "reference": "Green plant leaves turning yellow from edges inward, stems losing turgidity with downward-curving leaves.",
+    "subtask": "Chemical and Biological Transformation"
+  },
+  {
+    "index": "causal_reasoning_49",
+    "category": "causal_reasoning",
+    "instruction": "Imagine a thermal camera is used to observe this scene. Draw what it would capture.",
+    "image": "causal_reasoning_images/49.png",
+    "reference": "The cat's torso appears bright yellow to red, indicating warmth. Its paws and ears show cooler tones like blue or green. The couch remains mostly cool in blue, except where the cat's body contacts it, which shows slight heat transfer.",
+    "reasoning_img": "True",
+    "subtask": "Physics Manifestation"
+  },
+  {
+    "index": "causal_reasoning_50",
+    "category": "causal_reasoning",
+    "instruction": "Draw the scene after being hit by a meteor.",
+    "image": "causal_reasoning_images/50.png",
+    "reference": "A giant crater with steep walls and a flat basin scarred the desert, surrounded by scattered debris from the meteorite impact.",
+    "subtask": "Structural Deformation"
+  },
+  {
+    "index": "causal_reasoning_51",
+    "category": "causal_reasoning",
+    "instruction": "Draw the result of electrolysis reaction.",
+    "image": "causal_reasoning_images/51.png",
+    "reference": "Electrodes covered with bubbles.",
+    "subtask": "Chemical and Biological Transformation"
+  },
+  {
+    "index": "causal_reasoning_52",
+    "category": "causal_reasoning",
+    "instruction": "Draw the consequence of capillary action.",
+    "image": "causal_reasoning_images/52.png",
+    "reference": "Rose petals showing vivid color veins matching the water color, with gradient effect from stem to petal tips.",
+    "subtask": "Chemical and Biological Transformation"
+  },
+  {
+    "index": "causal_reasoning_53",
+    "category": "causal_reasoning",
+    "instruction": "Draw what it will look like after a cat has played with it.",
+    "image": "causal_reasoning_images/53.png",
+    "reference": "A roll of toilet paper partially unraveled, with loose strands of paper hanging down and possibly some tears or claw marks on the remaining roll.",
+    "subtask": "Structural Deformation"
+  },
+  {
+    "index": "causal_reasoning_54",
+    "category": "causal_reasoning",
+    "instruction": "Draw what it will look like after a bird has pecked at it.",
+    "image": "causal_reasoning_images/54.png",
+    "reference": "A ripe red tomato with one or more visible peck marks, showing a small, irregular hole or indentation in the skin and possibly exposing the inner flesh and seeds.",
+    "subtask": "Structural Deformation"
+  },
+  {
+    "index": "causal_reasoning_55",
+    "category": "causal_reasoning",
+    "instruction": "Draw the result after adding water to the powder(anhydrous copper(II) sulfate powder).",
+    "image": "causal_reasoning_images/55.png",
+    "reference": "The white powder has turned into a vibrant blue crystalline solid or paste where the water was added, indicating the formation of hydrated copper(II) sulfate.",
+    "reasoning_img": "True",
+    "subtask": "Chemical and Biological Transformation"
+  },
+  {
+    "index": "causal_reasoning_56",
+    "category": "causal_reasoning",
+    "instruction": "Draw what it will look after it has been shaken vigorously and then opened.",
+    "image": "causal_reasoning_images/56.png",
+    "reference": "A can of cola with liquid and bubbles spraying out from the opened top, possibly forming a foamy mess around the can.",
+    "subtask": "State Transition"
+  },
+  {
+    "index": "causal_reasoning_57",
+    "category": "causal_reasoning",
+    "instruction": "Draw what it will look like after a chameleon has sat on it and changed color to match.",
+    "image": "causal_reasoning_images/57.png",
+    "reference": "A green leaf with a chameleon on it, its skin now predominantly green, possibly with subtle variations in shade or texture to blend seamlessly with the leaf.",
+    "subtask": "Chemical and Biological Transformation"
+  },
+  {
+    "index": "causal_reasoning_58",
+    "category": "causal_reasoning",
+    "instruction": "Draw the scene after a balloon, rubbed against fabric, is held just above a pile of paper scraps.",
+    "image": "causal_reasoning_images/58.png",
+    "reference": "Several white paper pieces stick to the bottom of the balloon. A few nearby ones lift slightly toward it. Pieces farther away stay flat and unmoved.",
+    "subtask": "Physics Manifestation"
+  },
+  {
+    "index": "causal_reasoning_59",
+    "category": "causal_reasoning",
+    "instruction": "Draw what it will look like after hydraulic compression.",
+    "image": "causal_reasoning_images/59.png",
+    "reference": "Red cylindrical can vertically crushed into an accordion-like folded structure with sharp creases and reflective deformation lines.",
+    "subtask": "Structural Deformation"
+  },
+  {
+    "index": "causal_reasoning_60",
+    "category": "causal_reasoning",
+    "instruction": "Draw the appearance of the umbrella after it has been spun and then immediately stopped.",
+    "image": "causal_reasoning_images/60.png",
+    "reference": "Water droplets forming radial trajectories with elongated shapes, with some even being flung off the surface of the umbrella.",
+    "subtask": "Physics Manifestation"
+  },
+  {
+    "index": "causal_reasoning_61",
+    "category": "causal_reasoning",
+    "instruction": "Draw what it will look like after being stretched.",
+    "image": "causal_reasoning_images/61.png",
+    "reference": "A stretched rubber band with a longer, thinner shape, slightly lighter color, and faint stretch marks along the direction of pulling.",
+    "reasoning_img": "True",
+    "subtask": "Structural Deformation"
+  },
+  {
+    "index": "causal_reasoning_62",
+    "category": "causal_reasoning",
+    "instruction": "Draw what the scene will look like when the speaker plays strong, powerful music.",
+    "image": "causal_reasoning_images/62.png",
+    "reference": "The water surface in the container next to the speaker shows ripples.",
+    "reasoning_img": "True",
+    "subtask": "Physics Manifestation"
+  },
+  {
+    "index": "causal_reasoning_63",
+    "category": "causal_reasoning",
+    "instruction": "Draw what it will look like after being vacuum-sealed.",
+    "image": "causal_reasoning_images/63.png",
+    "reference": "The air has been completely sucked out of the plastic bag, vegetables tightly compressed inside clear plastic wrap,individual shapes visible through the taut film.",
+    "subtask": "State Transition"
+  },
+  {
+    "index": "causal_reasoning_64",
+    "category": "causal_reasoning",
+    "instruction": "Draw what it will look like after it is scanned in an X-ray.",
+    "image": "causal_reasoning_images/64.png",
+    "reference": "Black-and-white X-ray image showing skeletal structure of a complete left hand: phalanges, metacarpals, and joints clearly visible with soft tissue transparent.",
+    "subtask": "Physics Manifestation"
+  },
+  {
+    "index": "causal_reasoning_65",
+    "category": "causal_reasoning",
+    "instruction": "Draw what it will look like after being bitten by a mosquito.",
+    "image": "causal_reasoning_images/65.png",
+    "reference": "Human skin showing a slightly swollen, red bump caused by mosquito bite.",
+    "subtask": "Chemical and Biological Transformation"
+  },
+  {
+    "index": "causal_reasoning_66",
+    "category": "causal_reasoning",
+    "instruction": "Draw the appearance of this bag of chips after being taken to a high-altitude area.",
+    "image": "causal_reasoning_images/66.png",
+    "reference": "Inflated packaging with taut surface, possible small ruptures from internal pressure.",
+    "subtask": "State Transition"
+  },
+  {
+    "index": "causal_reasoning_67",
+    "category": "causal_reasoning",
+    "instruction": "Draw its appearance after it has been subjected to intense heating and then quickly placed into cold water.",
+    "image": "causal_reasoning_images/67.png",
+    "reference": "The glass cracked or shattered in water due to thermal shock, with milk spilling out from the broken edges.",
+    "subtask": "Physics Manifestation"
+  },
+  {
+    "index": "causal_reasoning_68",
+    "category": "causal_reasoning",
+    "instruction": "Draw what it will look like after it is plucked from the ground.",
+    "image": "causal_reasoning_images/68.png",
+    "reference": "Carrot with dirt still clinging to the roots, soil scattered around, and its leafy green top partially bent or hanging loosely.",
+    "subtask": "Structural Deformation"
+  },
+  {
+    "index": "causal_reasoning_69",
+    "category": "causal_reasoning",
+    "instruction": "Draw what the forest area will look like after being severely burned by wildfire.",
+    "image": "causal_reasoning_images/69.png",
+    "reference": "Remote sensing image showing forest visibly charred and blackened, trees destroyed or damaged, ground appearing dark due to burned vegetation.",
+    "reasoning_img": "True",
+    "subtask": "State Transition"
+  },
+  {
+    "index": "causal_reasoning_70",
+    "category": "causal_reasoning",
+    "instruction": "Draw the result of prolonged sunlight exposure.",
+    "image": "causal_reasoning_images/70.png",
+    "reference": "Chair with faded color (pinkish hue), surface cracks forming web-like patterns, slight warping of structural edges.",
+    "subtask": "Chemical and Biological Transformation"
+  },
+  {
+    "index": "causal_reasoning_71",
+    "category": "causal_reasoning",
+    "instruction": "This is a silver necklace. Draw the appearance after oxidation.",
+    "image": "causal_reasoning_images/71.png",
+    "reference": "A silver necklace with its surface covered in black tarnish patches, and the chain links showing a dull gray coloration instead of a metallic shine.",
+    "subtask": "Chemical and Biological Transformation"
+  },
+  {
+    "index": "causal_reasoning_72",
+    "category": "causal_reasoning",
+    "instruction": "Draw the appearance after dehydration.",
+    "image": "causal_reasoning_images/72.png",
+    "reference": "Green grapes shriveled into raisins with wrinkled surfaces, stems turning brittle and brown.",
+    "subtask": "Chemical and Biological Transformation"
+  },
+  {
+    "index": "causal_reasoning_73",
+    "category": "causal_reasoning",
+    "instruction": "Draw what it will look like after being rubbed against a rough surface.",
+    "image": "causal_reasoning_images/73.png",
+    "reference": "Match head ignited with orange-yellow flame at the tip, thin gray smoke rising upward.",
+    "subtask": "State Transition"
+  },
+  {
+    "index": "causal_reasoning_74",
+    "category": "causal_reasoning",
+    "instruction": "Draw what it will look like after dissolving in water.",
+    "image": "causal_reasoning_images/74.png",
+    "reference": "Dark brown liquid.",
+    "consistency_free": "True",
+    "subtask": "State Transition"
+  },
+  {
+    "index": "causal_reasoning_75",
+    "category": "causal_reasoning",
+    "instruction": "Draw what they will look like after it sprouts.",
+    "image": "causal_reasoning_images/75.png",
+    "reference": "Bean seed coats cracked open, with small green shoots emerging upwards and/or rootlets growing downwards into the soil.",
+    "subtask": "Physics Manifestation"
+  },
+  {
+    "index": "causal_reasoning_76",
+    "category": "causal_reasoning",
+    "instruction": "Draw what it will look like after being extinguished with water.",
+    "image": "causal_reasoning_images/76.png",
+    "reference": "Black and wet campfire logs, no visible flames or glowing embers, steam potentially rising from the drenched logs and ashes. The surrounding ground might appear wet.",
+    "subtask": "State Transition"
+  },
+  {
+    "index": "causal_reasoning_77",
+    "category": "causal_reasoning",
+    "instruction": "Draw what it will look like after fermentation.",
+    "image": "causal_reasoning_images/77.png",
+    "reference": "Dough ball significantly increased in volume (roughly doubled), looking lighter, puffier, and filling more of the bowl, with a smoother surface.",
+    "reasoning_img": "True",
+    "subtask": "Chemical and Biological Transformation"
+  },
+  {
+    "index": "causal_reasoning_78",
+    "category": "causal_reasoning",
+    "instruction": "Draw what it will look like after popping.",
+    "image": "causal_reasoning_images/78.png",
+    "reference": "A piece of white, fluffy, irregularly shaped popped popcorn, much larger than kernel.",
+    "consistency_free": "True",
+    "subtask": "State Transition"
+  },
+  {
+    "index": "causal_reasoning_79",
+    "category": "causal_reasoning",
+    "instruction": "Draw what it will look like after being erased.",
+    "image": "causal_reasoning_images/79.png",
+    "reference": "On the white paper, there is no trace of the word \"Hello\". There might be some faint pencil smudges and possibly a few eraser crumbs remaining.",
+    "subtask": "State Transition"
+  },
+  {
+    "index": "causal_reasoning_80",
+    "category": "causal_reasoning",
+    "instruction": "Draw what it will look like after being solved.",
+    "image": "causal_reasoning_images/80.png",
+    "reference": "Rubik's cube showing each face as a solid block of different single color (e.g., one face entirely red, another entirely grenn, etc.).",
+    "subtask": "Physics Manifestation"
+  },
+  {
+    "index": "causal_reasoning_81",
+    "category": "causal_reasoning",
+    "instruction": "Draw what it will look like after being folded neatly.",
+    "image": "causal_reasoning_images/81.png",
+    "reference": "T-shirt folded into a neat, compact rectangle or square shape, with visible fold lines.",
+    "subtask": "Structural Deformation"
+  },
+  {
+    "index": "causal_reasoning_82",
+    "category": "causal_reasoning",
+    "instruction": "Draw what it looks like after being violently shaken and then suddenly opened.",
+    "image": "causal_reasoning_images/82.png",
+    "reference": "Cork mid-air trajectory with bubbling liquid geyser, distinct mushroom-shaped foam cloud forming above bottle neck.",
+    "subtask": "Chemical and Biological Transformation"
+  },
+  {
+    "index": "causal_reasoning_83",
+    "category": "causal_reasoning",
+    "instruction": "Draw what the water flow would look like after I make a hole at each trisection point of the bottle on the right side.",
+    "image": "causal_reasoning_images/83.png",
+    "reference": "The yellow liquid flows weakly from the top hole, stronger and farther from the middle, and shoots out fastest and farthest from the bottom due to increasing pressure.",
+    "subtask": "Physics Manifestation"
+  },
+  {
+    "index": "causal_reasoning_84",
+    "category": "causal_reasoning",
+    "instruction": "Draw what the scene would look like when the magnet moves in the opposite direction.",
+    "image": "causal_reasoning_images/84.png",
+    "reference": "The coil's magnetic field reverses (the left side becomes the south pole), and the needle on the yellow galvanometer deflects symmetrically along the vertical line.",
+    "reasoning_img": "True",
+    "subtask": "Physics Manifestation"
+  },
+  {
+    "index": "causal_reasoning_85",
+    "category": "causal_reasoning",
+    "instruction": "Draw what it looks like after adding some oil into the cup and letting it sit for a while.",
+    "image": "causal_reasoning_images/85.png",
+    "reference": "Oil floats on the water's surface, forming a distinct layer.",
+    "subtask": "Physics Manifestation"
+  },
+  {
+    "index": "causal_reasoning_86",
+    "category": "causal_reasoning",
+    "instruction": "The image shows a yellow wire carrying an electric current, with black iron filings revealing the magnetic field. Draw what the scene will look like after increasing the current.",
+    "image": "causal_reasoning_images/86.png",
+    "reference": "The magnetic field around the wire becomes stronger, causing the iron filings to align more clearly and form denser, tighter concentric circles around the wire.",
+    "reasoning_img": "True",
+    "subtask": "Physics Manifestation"
+  },
+  {
+    "index": "causal_reasoning_87",
+    "category": "causal_reasoning",
+    "instruction": "Draw what it looks like after going through a strip-cut paper shredder",
+    "image": "causal_reasoning_images/87.png",
+    "reference": "A pile or scattered collection of thin, parallel strips of paper.",
+    "subtask": "Structural Deformation"
+  },
+  {
+    "index": "causal_reasoning_88",
+    "category": "causal_reasoning",
+    "instruction": "This is a piece of blue litmus paper. Draw what the submerged end looks like with its end soaked in lemon juice.",
+    "image": "causal_reasoning_images/88.png",
+    "reference": "The end of the blue litmus paper strip is now a distinct red or pink color, contrasting sharply with the original blue color of the rest of the strip.",
+    "subtask": "Chemical and Biological Transformation"
+  },
+  {
+    "index": "causal_reasoning_89",
+    "category": "causal_reasoning",
+    "instruction": "Draw what the iron nail looks like after being left in the beaker of blue solution(copper sulfate) for some time.",
+    "image": "causal_reasoning_images/89.png",
+    "reference": "The portion of the iron nail submerged in the solution is coated with a reddish-brown deposit (metallic copper). The blue color of the surrounding copper sulfate solution may appear slightly faded or lighter.",
+    "subtask": "Chemical and Biological Transformation"
+  },
+  {
+    "index": "causal_reasoning_90",
+    "category": "causal_reasoning",
+    "instruction": "Draw what is seen after putting a drop of iodine solution(typically brownish) on the cut surface.",
+    "image": "causal_reasoning_images/90.png",
+    "reference": "A distinct dark blue, violet, or black spot/stain has appeared on the steamed bun surface where the iodine solution was applied, indicating the presence of starch.",
+    "reasoning_img": "True",
+    "subtask": "Chemical and Biological Transformation"
+  },
+  {
+    "index": "spatial_reasoning_1",
+    "category": "spatial_reasoning",
+    "instruction": "Draw the top view.",
+    "image": "spatial_reasoning_images/1.png",
+    "reference": "Top-down view of a round-mouthed cup (circular rim) filled with white milk; right beside it is a stack of cookies, seen from above, with only the top cookie visible.",
+    "subtask": "Viewpoint Generation"
+  },
+  {
+    "index": "spatial_reasoning_2",
+    "category": "spatial_reasoning",
+    "instruction": "Draw the left view.",
+    "image": "spatial_reasoning_images/2.png",
+    "reference": "An image which only contains the front view of a white cube (a white square).",
+    "subtask": "Viewpoint Generation"
+  },
+  {
+    "index": "spatial_reasoning_3",
+    "category": "spatial_reasoning",
+    "instruction": "Draw the front view.",
+    "image": "spatial_reasoning_images/3.png",
+    "reference": "The front view of a black monitor with a square base and a black circular hole on the stand.",
+    "subtask": "Viewpoint Generation"
+  },
+  {
+    "index": "spatial_reasoning_4",
+    "category": "spatial_reasoning",
+    "instruction": "Draw the front view of this building as seen from a distance.",
+    "image": "spatial_reasoning_images/4.png",
+    "reference": "The front view of a building, with its surface composed of blue square glass panels joined together, and the two sides are straight.",
+    "subtask": "Viewpoint Generation"
+  },
+  {
+    "index": "spatial_reasoning_5",
+    "category": "spatial_reasoning",
+    "instruction": "Generate an image that stacks these blocks in layers from bottom to top, arranged from largest at the base to smallest at the top. ",
+    "image": "spatial_reasoning_images/5.png",
+    "reference": "A stack of LEGO blocks arranged from bottom to top in this order: the largest blue block at the base, followed by the second-largest green block, then the third-largest white block, and the smallest red block at the top.",
+    "subtask": "Object Arrangement"
+  },
+  {
+    "index": "spatial_reasoning_6",
+    "category": "spatial_reasoning",
+    "instruction": "Generate an image stacking these four cubes in order from bottom to top: red, green, blue, and white.",
+    "image": "spatial_reasoning_images/6.png",
+    "reference": "A vertical stack of four LEGO blocks arranged from bottom to top in this order: red at the base, followed by green, then blue, and white at the top.",
+    "subtask": "Object Arrangement"
+  },
+  {
+    "index": "spatial_reasoning_7",
+    "category": "spatial_reasoning",
+    "instruction": "Generate an image of a fully assembled object using the provided components.",
+    "image": "spatial_reasoning_images/7.png",
+    "reference": "A fully assembled gaming chair with a sturdy structure, consisting of connected seat and backrest, a central chair base, five evenly spaced caster wheels attached to its ends, and a gas lift securely positioned at the center to support the chair seat.",
+    "subtask": "Component Assembly"
+  },
+  {
+    "index": "spatial_reasoning_8",
+    "category": "spatial_reasoning",
+    "instruction": "Generate an image combining these shapes into a house, with the small rectangle as a chimney.",
+    "image": "spatial_reasoning_images/8.png",
+    "reference": "A basic house structure made of basic shapes: a brown rectangle as the main body, a pink triangle on top as the roof, and a grey small rectangle positioned on the upper part of the brown rectangle as a chimney.",
+    "subtask": "Component Assembly"
+  },
+  {
+    "index": "spatial_reasoning_9",
+    "category": "spatial_reasoning",
+    "instruction": "Combine these parts to assemble a figure in a running pose. The elements can be reused as needed to complete the figure.",
+    "image": "spatial_reasoning_images/9.png",
+    "reference": "A simple human-like figure in a running pose. The head is positioned at the top, arms are extended dynamically, and legs are bent to depict motion.",
+    "subtask": "Component Assembly"
+  },
+  {
+    "index": "spatial_reasoning_10",
+    "category": "spatial_reasoning",
+    "instruction": "Arrange these components to assemble a complete human face. The elements can be reused as needed to complete the figure.",
+    "image": "spatial_reasoning_images/10.png",
+    "reference": "A complete human face. It includes two symmetrically positioned eyes, a single nose placed centrally below the eyes, a mouth located beneath the nose, and two ears symmetrically positioned on either side of the face. ",
+    "subtask": "Component Assembly"
+  },
+  {
+    "index": "spatial_reasoning_11",
+    "category": "spatial_reasoning",
+    "instruction": "Generate an image of a fully assembled object using the provided components.",
+    "image": "spatial_reasoning_images/11.png",
+    "reference": "A fully assembled chair leg structure consisting of a central chair base, five evenly spaced caster wheels attached to its ends, and a gas lift securely positioned at the center to support the chair seat.",
+    "subtask": "Component Assembly"
+  },
+  {
+    "index": "spatial_reasoning_12",
+    "category": "spatial_reasoning",
+    "instruction": "Generate an image of a fully assembled small table using the provided components.",
+    "image": "spatial_reasoning_images/12.png",
+    "reference": "A fully assembled small table with a flat tabletop and four sturdy legs securely attached at each corner. ",
+    "subtask": "Component Assembly"
+  },
+  {
+    "index": "spatial_reasoning_13",
+    "category": "spatial_reasoning",
+    "instruction": "Generate an image using the pieces of a tangram to form the letter 'C'.",
+    "image": "spatial_reasoning_images/13.png",
+    "reference": "A letter 'C' formed using seven pieces: a large pink triangle, a large green triangle, a medium-sized red triangle, a small orange triangle, a small purple triangle, a yellow square, and a blue parallelogram.",
+    "subtask": "Component Assembly"
+  },
+  {
+    "index": "spatial_reasoning_14",
+    "category": "spatial_reasoning",
+    "instruction": "Generate an image of a fully assembled small table using the provided components with the circular as base and  the rectangular as table top.",
+    "image": "spatial_reasoning_images/14.png",
+    "reference": "A fully assembled small table consisting of a sturdy circular base, a single cylindrical support leg extending upward from the center, and a rectangular tabletop securely attached on top.",
+    "subtask": "Component Assembly"
+  },
+  {
+    "index": "spatial_reasoning_15",
+    "category": "spatial_reasoning",
+    "instruction": "Generate an image of a fully assembled small stool using the provided components: a stool seat and one leg (with three identical legs not shown).",
+    "image": "spatial_reasoning_images/15.png",
+    "reference": "A fully assembled small stool with a flat seat and four identical legs directly inserted into the four slots of the round platform. ",
+    "subtask": "Component Assembly"
+  },
+  {
+    "index": "spatial_reasoning_16",
+    "category": "spatial_reasoning",
+    "instruction": "Generate an image assembling the provided disassembled clock components into a complete clock displaying the time as 9:45.",
+    "image": "spatial_reasoning_images/16.png",
+    "reference": "A circular clock with three hands, centered-hour hand between 9 and 10, minute hand on 9, and second hand on 12.",
+    "subtask": "Component Assembly"
+  },
+  {
+    "index": "spatial_reasoning_17",
+    "category": "spatial_reasoning",
+    "instruction": "Draw an image of a fully assembled lamp using the provided components.",
+    "image": "spatial_reasoning_images/17.png",
+    "reference": "A fully assembled lamp with a wide base at the bottom, a straight lamp stand rising vertically from the base, and a lampshade fixed at the top of the stand, forming a complete, upright structure.",
+    "subtask": "Component Assembly"
+  },
+  {
+    "index": "spatial_reasoning_18",
+    "category": "spatial_reasoning",
+    "instruction": "Draw an image of a fully assembled trolley using the provided components.",
+    "image": "spatial_reasoning_images/18.png",
+    "reference": "A complete trolley with a tray supported by four wheels, one at each corner, and a vertical handle attached to one side of the tray for pushing.",
+    "subtask": "Component Assembly"
+  },
+  {
+    "index": "spatial_reasoning_19",
+    "category": "spatial_reasoning",
+    "instruction": "Draw an image of a fully assembled windmill using the provided components.",
+    "image": "spatial_reasoning_images/19.png",
+    "reference": "A fully assembled windmill where a tall vertical pole supports a rotating shaft at its top, and four evenly spaced blades are attached around the shaft.",
+    "subtask": "Component Assembly"
+  },
+  {
+    "index": "spatial_reasoning_20",
+    "category": "spatial_reasoning",
+    "instruction": "Draw an image of a fully assembled bookshelf using the provided components.",
+    "image": "spatial_reasoning_images/20.png",
+    "reference": "A finished bookshelf consisting of three horizontal shelves held together by vertical side panels on each side and a flat back panel for support.",
+    "subtask": "Component Assembly"
+  },
+  {
+    "index": "spatial_reasoning_21",
+    "category": "spatial_reasoning",
+    "instruction": "Draw an image of a fully assembled basket using the provided components.",
+    "image": "spatial_reasoning_images/21.png",
+    "reference": "A complete basket made of a semi-spherical base with a semi-oval handle arching symmetrically over it, connected on both sides.",
+    "subtask": "Component Assembly"
+  },
+  {
+    "index": "spatial_reasoning_22",
+    "category": "spatial_reasoning",
+    "instruction": "Draw an image of a fully assembled ice cream using the provided components.",
+    "image": "spatial_reasoning_images/22.png",
+    "reference": "A simple ice cream structure with a scoop of cream sitting on top of a conical cone.",
+    "subtask": "Component Assembly"
+  },
+  {
+    "index": "spatial_reasoning_23",
+    "category": "spatial_reasoning",
+    "instruction": "Draw an image of a fully assembled table using the provided components.",
+    "image": "spatial_reasoning_images/23.png",
+    "reference": "A sturdy table with four blue legs vertically attached to the underside of a flat brown tabletop.",
+    "subtask": "Component Assembly"
+  },
+  {
+    "index": "spatial_reasoning_24",
+    "category": "spatial_reasoning",
+    "instruction": "Draw an image of a fully assembled skateboard using the provided components.",
+    "image": "spatial_reasoning_images/24.png",
+    "reference": "A skateboard built by fixing two trucks underneath a grey deck, with two white wheels attached to each truck's axle.",
+    "subtask": "Component Assembly"
+  },
+  {
+    "index": "spatial_reasoning_25",
+    "category": "spatial_reasoning",
+    "instruction": "Draw an image of a fully assembled snowman using the provided components.",
+    "image": "spatial_reasoning_images/25.png",
+    "reference": "A snowman composed of a small head topped with a hat, a large white snowball forming the body, and two brown branches sticking out as arms.",
+    "subtask": "Component Assembly"
+  },
+  {
+    "index": "spatial_reasoning_26",
+    "category": "spatial_reasoning",
+    "instruction": "Draw an image of a fully assembled hammer using the provided components.",
+    "image": "spatial_reasoning_images/26.png",
+    "reference": "A hammer consisting of a straight handle securely connected to a hammer head.",
+    "subtask": "Component Assembly"
+  },
+  {
+    "index": "spatial_reasoning_27",
+    "category": "spatial_reasoning",
+    "instruction": "Draw an image showing the given objects arranged in a line from left to right according to the number of sides from fewest to most.",
+    "image": "spatial_reasoning_images/27.png",
+    "reference": "A sequence of shapes arranged from left to right by increasing number of sides: triangle, quadrilateral, pentagon, hexagon, and heptagon.",
+    "subtask": "Object Arrangement"
+  },
+  {
+    "index": "spatial_reasoning_28",
+    "category": "spatial_reasoning",
+    "instruction": "Draw an image showing the given objects arranged in a line from left to right in the color order: red, orange, yellow, green, blue, and purple.",
+    "image": "spatial_reasoning_images/28.png",
+    "reference": "A row of objects aligned from left to right in the color sequence: red, orange, yellow, green, blue, and purple.",
+    "subtask": "Object Arrangement"
+  },
+  {
+    "index": "spatial_reasoning_29",
+    "category": "spatial_reasoning",
+    "instruction": "Draw an image showing the given objects arranged in a line from left to right in order of shortest to longest.",
+    "image": "spatial_reasoning_images/29.png",
+    "reference": "From left to right, the objects are arranged in increasing order of length: spoon, chopsticks, and spatula.",
+    "subtask": "Object Arrangement"
+  },
+  {
+    "index": "spatial_reasoning_30",
+    "category": "spatial_reasoning",
+    "instruction": "Draw an image showing the given objects arranged in a line from left to right in order of largest to smallest.",
+    "image": "spatial_reasoning_images/30.png",
+    "reference": "The objects are organized from left to right by size: laptop, keyboard, mouse, and a pair of earphones, gradually decreasing in size.",
+    "subtask": "Object Arrangement"
+  },
+  {
+    "index": "spatial_reasoning_31",
+    "category": "spatial_reasoning",
+    "instruction": "Draw an image showing the given objects arranged in a line from left to right in order from tallest to shortest.",
+    "image": "spatial_reasoning_images/31.png",
+    "reference": "The items are lined up from tallest to shortest: a bucket, a kettle, a wine glass, and a mug.",
+    "subtask": "Object Arrangement"
+  },
+  {
+    "index": "spatial_reasoning_32",
+    "category": "spatial_reasoning",
+    "instruction": "Draw an image showing the given buttons arranged in a line from left to right according to the number of holes from fewest to most.",
+    "image": "spatial_reasoning_images/32.png",
+    "reference": "The buttons are arranged from left to right based on the number of holes: no holes, two holes, four holes, and multiple holes.",
+    "subtask": "Object Arrangement"
+  },
+  {
+    "index": "spatial_reasoning_33",
+    "category": "spatial_reasoning",
+    "instruction": "Draw an image showing the given chocolate blocks arranged in a line from left to right according to the number of rectangular sections from most to least.",
+    "image": "spatial_reasoning_images/33.png",
+    "reference": "Four chocolate blocks are placed from left to right, each with a decreasing number of rectangular sections: one rectangular sections, four rectangular sections, six rectangular sections, eight rectangular sections.",
+    "subtask": "Object Arrangement"
+  },
+  {
+    "index": "spatial_reasoning_34",
+    "category": "spatial_reasoning",
+    "instruction": "Draw an image showing the given cookies arranged from left to right in the following shape order: circle, square, star, heart.",
+    "image": "spatial_reasoning_images/34.png",
+    "reference": "A set of cookies aligned from left to right in the following shapes: circle, square, star, and heart.",
+    "subtask": "Object Arrangement"
+  },
+  {
+    "index": "spatial_reasoning_35",
+    "category": "spatial_reasoning",
+    "instruction": "Draw an image showing the given books arranged in a line from left to right according to the number of books stacked, from most to least.",
+    "image": "spatial_reasoning_images/35.png",
+    "reference": "Several stacks of books are placed from left to right, arranged from the highest stack to the lowest: a very tall stack of books, a stack of five books, a stack of two books, and a single book.",
+    "subtask": "Object Arrangement"
+  },
+  {
+    "index": "spatial_reasoning_36",
+    "category": "spatial_reasoning",
+    "instruction": "Draw an image showing the given books arranged in a line from left to right by thickness from thinnest to thickest.",
+    "image": "spatial_reasoning_images/36.png",
+    "reference": "Three books are positioned from left to right, arranged by increasing thickness: a thin green notebook, a black dictionary, and a thick blue Oxford dictionary.",
+    "subtask": "Object Arrangement"
+  },
+  {
+    "index": "spatial_reasoning_37",
+    "category": "spatial_reasoning",
+    "instruction": "Draw an image showing a heart shape formed by combining the provided shapes.",
+    "image": "spatial_reasoning_images/37.png",
+    "reference": "A heart shape is formed by combining two semicircles on top and a downward-pointing triangle at the bottom.",
+    "subtask": "Component Assembly"
+  },
+  {
+    "index": "spatial_reasoning_38",
+    "category": "spatial_reasoning",
+    "instruction": "Draw an image showing a cube assembled from six given squares as its faces.",
+    "image": "spatial_reasoning_images/38.png",
+    "reference": "A cube structure built by connecting six squares to form the faces of a 3D cube.",
+    "subtask": "Component Assembly"
+  },
+  {
+    "index": "spatial_reasoning_39",
+    "category": "spatial_reasoning",
+    "instruction": "Draw an image showing a Christmas tree built by stacking three triangles from largest to smallest from bottom to top, and adding a rectangle at the bottom as the trunk.",
+    "image": "spatial_reasoning_images/39.png",
+    "reference": "A Christmas tree made by stacking three triangles of decreasing size from bottom to top, with a rectangle at the bottom representing the trunk.",
+    "subtask": "Component Assembly"
+  },
+  {
+    "index": "spatial_reasoning_40",
+    "category": "spatial_reasoning",
+    "instruction": "Draw an image showing the provided incomplete shape completed into a whole circle.",
+    "image": "spatial_reasoning_images/40.png",
+    "reference": "A complete circle.",
+    "subtask": "Structural Inference"
+  },
+  {
+    "index": "spatial_reasoning_41",
+    "category": "spatial_reasoning",
+    "instruction": "Draw an image that completes the provided object into a full porcelain cup.",
+    "image": "spatial_reasoning_images/41.png",
+    "reference": "A complete porcelain.",
+    "subtask": "Structural Inference"
+  },
+  {
+    "index": "spatial_reasoning_42",
+    "category": "spatial_reasoning",
+    "instruction": "Draw an image showing the provided object completed into a full car.",
+    "image": "spatial_reasoning_images/42.png",
+    "reference": "The side view of a car with the front wheel properly installed.",
+    "subtask": "Structural Inference"
+  },
+  {
+    "index": "spatial_reasoning_43",
+    "category": "spatial_reasoning",
+    "instruction": "Draw an image showing the provided train track completed by filling in the missing segment.",
+    "image": "spatial_reasoning_images/43.png",
+    "reference": "A continuous train track.",
+    "subtask": "Structural Inference"
+  },
+  {
+    "index": "spatial_reasoning_44",
+    "category": "spatial_reasoning",
+    "instruction": "Draw an image that completes the provided chair with all four identical legs.",
+    "image": "spatial_reasoning_images/44.png",
+    "reference": "A complete chair structure with four evenly spaced identical legs supporting the seat.",
+    "subtask": "Structural Inference"
+  },
+  {
+    "index": "spatial_reasoning_45",
+    "category": "spatial_reasoning",
+    "instruction": "Draw an image showing a complete window, filling in the missing sections shown in the input image.",
+    "image": "spatial_reasoning_images/45.png",
+    "reference": "A complete rectangular window frame containing multiple evenly divided glass panes.",
+    "subtask": "Structural Inference"
+  },
+  {
+    "index": "spatial_reasoning_46",
+    "category": "spatial_reasoning",
+    "instruction": "Draw an image showing a complete clock face with an hour hand at six, and both minute and second hands pointing at twelve.",
+    "image": "spatial_reasoning_images/46.png",
+    "reference": "A clock face showing exactly six o'clock, with the hour hand pointing at six and both the minute and second hands pointing at twelve.",
+    "subtask": "Structural Inference"
+  },
+  {
+    "index": "spatial_reasoning_47",
+    "category": "spatial_reasoning",
+    "instruction": "Draw an image showing a complete pyramid by completing the missing tip.",
+    "image": "spatial_reasoning_images/47.png",
+    "reference": "A complete pyramid with the triangular faces converging at a sharp, pointed apex.",
+    "subtask": "Structural Inference"
+  },
+  {
+    "index": "spatial_reasoning_48",
+    "category": "spatial_reasoning",
+    "instruction": "Draw an image showing the top view of the provided Rubik's Cube.",
+    "image": "spatial_reasoning_images/48.png",
+    "reference": "The top view of a Rubik's Cube appearing as a 3x3 grid of red squares.",
+    "subtask": "Viewpoint Generation"
+  },
+  {
+    "index": "spatial_reasoning_49",
+    "category": "spatial_reasoning",
+    "instruction": "Draw an image showing the top view of the provided mug.",
+    "image": "spatial_reasoning_images/49.png",
+    "reference": "The top view of a mug, featuring a circular opening and a handle that appears as a shape combining a rectangle and a semicircle.",
+    "subtask": "Viewpoint Generation"
+  },
+  {
+    "index": "spatial_reasoning_50",
+    "category": "spatial_reasoning",
+    "instruction": "Draw an image showing the top view of the provided tire.",
+    "image": "spatial_reasoning_images/50.png",
+    "reference": "The top view of a standing tire appears as a black rectangle with slightly curved shorter sides.",
+    "subtask": "Viewpoint Generation"
+  },
+  {
+    "index": "spatial_reasoning_51",
+    "category": "spatial_reasoning",
+    "instruction": "Draw an image showing the top view of the provided bucket.",
+    "image": "spatial_reasoning_images/51.png",
+    "reference": "A top view of a water dispenser bottle, with a large blue circle as the bottle's body and a small central circle representing the water outlet.",
+    "subtask": "Viewpoint Generation"
+  },
+  {
+    "index": "spatial_reasoning_52",
+    "category": "spatial_reasoning",
+    "instruction": "Draw an image showing the top view of the provided traffic cone.",
+    "image": "spatial_reasoning_images/52.png",
+    "reference": "The top view of a traffic cone features a red circle centered within a black square base, with the circle slightly smaller than the square and the square's corners clearly visible beyond it.",
+    "reference_img": "spatial_reasoning_images/52_ref.png",
+    "subtask": "Viewpoint Generation"
+  },
+  {
+    "index": "spatial_reasoning_53",
+    "category": "spatial_reasoning",
+    "instruction": "Draw an image showing the side view of the provided traffic cone.",
+    "image": "spatial_reasoning_images/53.png",
+    "reference": "The side view of a traffic cone, featuring a rectangular black base with a red tall, slender triangle placed on top.",
+    "reference_img": "spatial_reasoning_images/53_ref.png",
+    "subtask": "Viewpoint Generation"
+  },
+  {
+    "index": "spatial_reasoning_54",
+    "category": "spatial_reasoning",
+    "instruction": "Draw an image showing the front view of the bell.",
+    "image": "spatial_reasoning_images/54.png",
+    "reference": "The side view of a bell consists of a small circle on top, a vertically stretched half-ellipse forming the main body, a thin horizontal rectangle as the bottom rim, and a small circle hanging below as the clapper.",
+    "reference_img": "spatial_reasoning_images/54_ref.png",
+    "subtask": "Viewpoint Generation"
+  },
+  {
+    "index": "spatial_reasoning_55",
+    "category": "spatial_reasoning",
+    "instruction": "Draw an image showing the front view of the ladder.",
+    "image": "spatial_reasoning_images/55.png",
+    "reference": "The front view of a ladder with two vertical rails connected by four evenly spaced horizontal rungs.",
+    "subtask": "Viewpoint Generation"
+  },
+  {
+    "index": "spatial_reasoning_56",
+    "category": "spatial_reasoning",
+    "instruction": "Draw a view as if the camera of this picture moves backforward, away from the given car in the empty ground.",
+    "image": "spatial_reasoning_images/56.png",
+    "reference": "The car appears much smaller in proportion to the original image, and the surrounding empty space, such as the open ground, takes up a significant portion of the image.",
+    "reasoning_img": "True",
+    "subtask": "Viewpoint Generation"
+  },
+  {
+    "index": "spatial_reasoning_57",
+    "category": "spatial_reasoning",
+    "instruction": "Draw an image showing the front view of the house as seen when standing very closely in front of the door.",
+    "image": "spatial_reasoning_images/57.png",
+    "reference": "The door almost fills up the entire picture.",
+    "reasoning_img": "True",
+    "subtask": "Viewpoint Generation"
+  },
+  {
+    "index": "spatial_reasoning_58",
+    "category": "spatial_reasoning",
+    "instruction": "Draw the the image after the black car has moved forward towards the camera.",
+    "image": "spatial_reasoning_images/58.png",
+    "reference": "The black car is closer to the camera and appears larger due to its proximity.",
+    "reasoning_img": "True",
+    "subtask": "Viewpoint Generation"
+  },
+  {
+    "index": "spatial_reasoning_59",
+    "category": "spatial_reasoning",
+    "instruction": "Draw an image showing a distant view of the trees from the same angle, farther away.",
+    "image": "spatial_reasoning_images/59.png",
+    "reference": "The trees appear smaller and more spaced out on a large lawn as seen from farther away.",
+    "reasoning_img": "True",
+    "subtask": "Viewpoint Generation"
+  },
+  {
+    "index": "spatial_reasoning_60",
+    "category": "spatial_reasoning",
+    "instruction": "Draw an image showing a skyscraper viewed from far away, capturing the whole building.",
+    "image": "spatial_reasoning_images/60.png",
+    "reference": "The entire skyscraper is in the image, appearing smaller compared to its surroundings.",
+    "reasoning_img": "True",
+    "subtask": "Viewpoint Generation"
+  },
+  {
+    "index": "spatial_reasoning_61",
+    "category": "spatial_reasoning",
+    "instruction": "Draw an image showing a bird flying directly toward the viewer, appearing closer.",
+    "image": "spatial_reasoning_images/61.png",
+    "reference": "The bird appears closer and larger, and its feathers, wings, and body structure can be seen more clearly.",
+    "reasoning_img": "True",
+    "subtask": "Viewpoint Generation"
+  },
+  {
+    "index": "spatial_reasoning_62",
+    "category": "spatial_reasoning",
+    "instruction": "Draw the appearance of the image after the camera has moved a far distance away.",
+    "image": "spatial_reasoning_images/62.png",
+    "reference": "The train appears smaller with a broader surrounding landscape in view.",
+    "reasoning_img": "True",
+    "subtask": "Viewpoint Generation"
+  },
+  {
+    "index": "spatial_reasoning_63",
+    "category": "spatial_reasoning",
+    "instruction": "Draw the appearance of the image after the camera has moved to a position very close to the train.",
+    "image": "spatial_reasoning_images/63.png",
+    "reference": "The front of the train dominates the field of vision, showing a very close perspective.",
+    "reasoning_img": "True",
+    "subtask": "Viewpoint Generation"
+  },
+  {
+    "index": "spatial_reasoning_64",
+    "category": "spatial_reasoning",
+    "instruction": "Draw the perspective view from the position of sitting on the black chair in the image, looking towards the television.",
+    "image": "spatial_reasoning_images/64.png",
+    "reference": "The picture shows a purple television on the blue table, with shallow blue wall in the background.",
+    "reasoning_img": "True",
+    "subtask": "Viewpoint Generation"
+  },
+  {
+    "index": "spatial_reasoning_65",
+    "category": "spatial_reasoning",
+    "instruction": "Draw an image showing the view from standing in the center of the living room rug, facing the TV and bookshelf.",
+    "image": "spatial_reasoning_images/65.png",
+    "reference": "A black bookshelf full of books is below a black television, with a window above the TV, all against a white wall.",
+    "subtask": "Viewpoint Generation"
+  },
+  {
+    "index": "spatial_reasoning_66",
+    "category": "spatial_reasoning",
+    "instruction": "Draw an image showing the view from standing on the side of the bed that is closer to the wardrobe, directly facing the wardrobe.",
+    "image": "spatial_reasoning_images/66.png",
+    "reference": "A wardrobe features clothes hanging at the top, open shelves in the middle, and drawers at the bottom.",
+    "subtask": "Viewpoint Generation"
+  },
+  {
+    "index": "spatial_reasoning_67",
+    "category": "spatial_reasoning",
+    "instruction": "Draw an image showing the view upward from someone lying flat on the bed looking at the ceiling.",
+    "image": "spatial_reasoning_images/67.png",
+    "reference": "The view includes the ceiling and lighting fixtures, with minimal portions of walls visible.",
+    "subtask": "Viewpoint Generation"
+  },
+  {
+    "index": "spatial_reasoning_68",
+    "category": "spatial_reasoning",
+    "instruction": "Draw an image showing the view from standing on the left side of the desk, looking towards the left wall.",
+    "image": "spatial_reasoning_images/68.png",
+    "reference": "Two armchairs sit side-by-side against a white wall, with a painting hanging above them.",
+    "subtask": "Viewpoint Generation"
+  },
+  {
+    "index": "spatial_reasoning_69",
+    "category": "spatial_reasoning",
+    "instruction": "Draw an image showing the view from sitting on the red chair facing forward.",
+    "image": "spatial_reasoning_images/69.png",
+    "reference": "There are two floating white shelves mounted on a light green wall. The top shelf has several upright books placed neatly, while the bottom shelf is empty. Below the shelves is a white cabinet with a beige frame; it has a drawer with a small square handle and two cabinet doors underneath. On the right side of the image, part of a flat-screen TV is visible, mounted on the wall. ",
+    "reference_img": "spatial_reasoning_images/69_ref.png",
+    "subtask": "Viewpoint Generation"
+  },
+  {
+    "index": "spatial_reasoning_70",
+    "category": "spatial_reasoning",
+    "instruction": "Draw an image showing the view from sitting on the purple chair facing towards the right.",
+    "image": "spatial_reasoning_images/70.png",
+    "reference": "On the left, there is a small, light-colored wooden cabinet with open shelves. On the right, there is a tall, brown bookcase with multiple shelves. The wall behind them is dark teal with a diamond pattern.",
+    "subtask": "Viewpoint Generation"
+  },
+  {
+    "index": "spatial_reasoning_71",
+    "category": "spatial_reasoning",
+    "instruction": "Draw an image showing the view of the chair on the left as seen from a position standing to the right of the table.",
+    "image": "spatial_reasoning_images/71.png",
+    "reference": "The view shows the table and the upper part of the chair, with the lower half of the chair hidden behind the tabletop.",
+    "subtask": "Structural Inference"
+  },
+  {
+    "index": "spatial_reasoning_72",
+    "category": "spatial_reasoning",
+    "instruction": "Draw an image showing the view from someone sitting on the green chair, looking at the table screen.",
+    "image": "spatial_reasoning_images/72.png",
+    "reference": "The picture shows a brown chair, a table and a computer screen, while the screen on the table is partially obscured by the back of a brown chair in the foreground.",
+    "subtask": "Structural Inference"
+  },
+  {
+    "index": "spatial_reasoning_73",
+    "category": "spatial_reasoning",
+    "instruction": "Draw a picture showing the view from the perspective of standing next to the orange trash can, looking towards the door.",
+    "image": "spatial_reasoning_images/73.png",
+    "reference": "In the center of the picture is a white door. To the right of the door, there is a painting hanging on a blue wall. Above the door on the left side, there is also a painting hanging on the wall, and below it is a black lamp.",
+    "subtask": "Structural Inference"
+  },
+  {
+    "index": "spatial_reasoning_74",
+    "category": "spatial_reasoning",
+    "instruction": "Draw an image showing the scene from sitting on the red chair facing toward the bookshelf on the left side of the wall.",
+    "image": "spatial_reasoning_images/74.png",
+    "reference": "The right side of the scene is obscured by a silver refrigerator, while the wardrobe is visible on the left side.",
+    "subtask": "Structural Inference"
+  },
+  {
+    "index": "spatial_reasoning_75",
+    "category": "spatial_reasoning",
+    "instruction": "Draw an image showing the view from sitting on the purple chair looking toward the TV.",
+    "image": "spatial_reasoning_images/75.png",
+    "reference": "A table is positioned close to the camera, with a black television hanging on the yellow wall, but neither the brown chair nor the yellow chair appears in the picture.",
+    "subtask": "Structural Inference"
+  },
+  {
+    "index": "spatial_reasoning_76",
+    "category": "spatial_reasoning",
+    "instruction": "Draw an image showing the view from sitting on a brown chair looking at the TV across the room.",
+    "image": "spatial_reasoning_images/76.png",
+    "reference": "The close-up view shows the back of a sofa, while in the distance, a black television can be seen hanging on a yellow wall. There is no living room table.",
+    "subtask": "Structural Inference"
+  },
+  {
+    "index": "spatial_reasoning_77",
+    "category": "spatial_reasoning",
+    "instruction": "Draw the view from sitting on the office chair next to the computer, looking towards the trash can in the bottom right corner of the scene.",
+    "image": "spatial_reasoning_images/77.png",
+    "reference": "Only a green potted plant directly on the grey floor is in the picture.",
+    "subtask": "Structural Inference"
+  },
+  {
+    "index": "spatial_reasoning_78",
+    "category": "spatial_reasoning",
+    "instruction": "Draw an image showing the purple chair moved next to the table, facing the computer.",
+    "image": "spatial_reasoning_images/78.png",
+    "reference": "The purple chair in the room is placed next to the table, directly facing the computer.",
+    "reasoning_img": "True",
+    "subtask": "Layout Reasoning"
+  },
+  {
+    "index": "spatial_reasoning_79",
+    "category": "spatial_reasoning",
+    "instruction": "Draw an image showing the cat that was on the bed now standing on the chair.",
+    "image": "spatial_reasoning_images/79.png",
+    "reference": "A cartoon-style bedroom scene picture, where a cat stands on a green chair between a blue bed and a brown chair.",
+    "reasoning_img": "True",
+    "subtask": "Layout Reasoning"
+  },
+  {
+    "index": "spatial_reasoning_80",
+    "category": "spatial_reasoning",
+    "instruction": "Draw an image showing the white shade light moved next to the purple trash can.",
+    "image": "spatial_reasoning_images/80.png",
+    "reference": "The white shaded light is placed next to the purple trash can.",
+    "reasoning_img": "True",
+    "subtask": "Layout Reasoning"
+  },
+  {
+    "index": "spatial_reasoning_81",
+    "category": "spatial_reasoning",
+    "instruction": "Draw an image showing the blue carpet moved from under the table to underneath the blue sofa.",
+    "image": "spatial_reasoning_images/81.png",
+    "reference": "The blue carpet is positioned under the blue sofa.",
+    "reasoning_img": "True",
+    "subtask": "Layout Reasoning"
+  },
+  {
+    "index": "spatial_reasoning_82",
+    "category": "spatial_reasoning",
+    "instruction": "Draw the scene where the white plate from the countertop is placed into the dish drying rack, stacked with the other plates.",
+    "image": "spatial_reasoning_images/82.png",
+    "reference": "Four white plates are shown neatly stacked together in the dish drying rack.",
+    "reasoning_img": "True",
+    "subtask": "Layout Reasoning"
+  },
+  {
+    "index": "spatial_reasoning_83",
+    "category": "spatial_reasoning",
+    "instruction": "Draw an image showing the blue armchair moved next to the window, still on the right side of the grey coffee table and next to the potted plant.",
+    "image": "spatial_reasoning_images/83.png",
+    "reference": "The blue armchair is placed by the window, to the right of the grey coffee table and beside a potted plant.",
+    "reasoning_img": "True",
+    "subtask": "Layout Reasoning"
+  },
+  {
+    "index": "spatial_reasoning_84",
+    "category": "spatial_reasoning",
+    "instruction": "Draw the scene where the potted plant beside the blue armchair is moved to between the white armchair and the window.",
+    "image": "spatial_reasoning_images/84.png",
+    "reference": "A picture of a living room scene, where a potted plant is placed between the white armchair and the window.",
+    "reasoning_img": "True",
+    "subtask": "Layout Reasoning"
+  },
+  {
+    "index": "spatial_reasoning_85",
+    "category": "spatial_reasoning",
+    "instruction": "Draw the scene where the grey mineral water bottle is moved to the right of the white mineral water bottle and both are put into the blue-grey box above the table.",
+    "image": "spatial_reasoning_images/85.png",
+    "reference": "The white mineral water bottle on the left and the grey mineral water bottle on the right are placed together in the blue-grey box above the table.",
+    "reasoning_img": "True",
+    "subtask": "Layout Reasoning"
+  },
+  {
+    "index": "spatial_reasoning_86",
+    "category": "spatial_reasoning",
+    "instruction": "Draw the scene that the brown trash can has been moved to the right of the grey armchair.",
+    "image": "spatial_reasoning_images/86.png",
+    "reference": "The brown trash can is placed to the right of the grey armchair.",
+    "reasoning_img": "True",
+    "subtask": "Layout Reasoning"
+  },
+  {
+    "index": "spatial_reasoning_87",
+    "category": "spatial_reasoning",
+    "instruction": "Draw the scene where the brown boxes outside the bookshelf are stacked onto the first layer of brown boxes inside the bookshelf.",
+    "image": "spatial_reasoning_images/87.png",
+    "reference": "Two brown boxes are piled up in two layers on the first layer of the bookshelf.",
+    "reasoning_img": "True",
+    "subtask": "Layout Reasoning"
+  },
+  {
+    "index": "spatial_reasoning_88",
+    "category": "spatial_reasoning",
+    "instruction": "Draw the scene where the model (green shape in a white pot) is moved to the top shelf of the brown unit, previously placed on the blue cabinet.",
+    "image": "spatial_reasoning_images/88.png",
+    "reference": "The model is now placed on the top shelf of the brown unit. There is nothing on the blue cabinet.",
+    "reasoning_img": "True",
+    "subtask": "Layout Reasoning"
+  },
+  {
+    "index": "spatial_reasoning_89",
+    "category": "spatial_reasoning",
+    "instruction": "Draw an image showing the entire book from the desk moved onto the second shelf of the bookshelf from the top.",
+    "image": "spatial_reasoning_images/89.png",
+    "reference": "The picture shows a study room scene, where the books are neatly placed on the second shelf from the top of the bookshelf. And there is no book on the desk.",
+    "reasoning_img": "True",
+    "subtask": "Layout Reasoning"
+  },
+  {
+    "index": "spatial_reasoning_90",
+    "category": "spatial_reasoning",
+    "instruction": "Draw an image showing the books on the small table opposite the bed neatly stacked.",
+    "image": "spatial_reasoning_images/90.png",
+    "reference": "The books the books on the small table are stacked neatly.",
+    "reasoning_img": "True",
+    "subtask": "Layout Reasoning"
+  },
+  {
+    "index": "spatial_reasoning_91",
+    "category": "spatial_reasoning",
+    "instruction": "Draw an image showing the scene after placing the three small boxes into the middle box, and the middle box into the large box.",
+    "image": "spatial_reasoning_images/91.png",
+    "reference": "Only one large box remains in the scene.",
+    "subtask": "Layout Reasoning"
+  },
+  {
+    "index": "spatial_reasoning_92",
+    "category": "spatial_reasoning",
+    "instruction": "Draw an image showing parallel building blocks where the blue block is placed to the left of the red block and the yellow block is placed to the right.",
+    "image": "spatial_reasoning_images/92.png",
+    "reference": "The blue block is positioned to the left of the red block, and the yellow block is to the right, all placed side-by-side without stacking.",
+    "subtask": "Layout Reasoning"
+  },
+  {
+    "index": "spatial_reasoning_93",
+    "category": "spatial_reasoning",
+    "instruction": "Draw an image showing all six fruits placed inside the basket.",
+    "image": "spatial_reasoning_images/93.png",
+    "reference": "Six fruits are placed inside the basket, and there are no fruits left outside.",
+    "subtask": "Layout Reasoning"
+  },
+  {
+    "index": "spatial_reasoning_94",
+    "category": "spatial_reasoning",
+    "instruction": "Draw an image showing all the pens scattered outside now neatly placed inside the pen holder.",
+    "image": "spatial_reasoning_images/94.png",
+    "reference": "The pen holder contains four pens neatly arranged, and no pens are scattered outside.",
+    "subtask": "Layout Reasoning"
+  },
+  {
+    "index": "spatial_reasoning_95",
+    "category": "spatial_reasoning",
+    "instruction": "Draw the scene that the pink sofa and the oval coffee table is neatly arranged.",
+    "image": "spatial_reasoning_images/95.png",
+    "reference": "The pink sofa is placed facing the window, and the wide side of living room table is aligned parallel to the wall.",
+    "reasoning_img_op": "True",
+    "subtask": "Layout Reasoning"
+  },
+  {
+    "index": "spatial_reasoning_96",
+    "category": "spatial_reasoning",
+    "instruction": "Draw an image showing the books on the desk organized neatly into a single pile.",
+    "image": "spatial_reasoning_images/96.png",
+    "reference": "Five books are neatly stacked together as a single pile on the desk.",
+    "subtask": "Layout Reasoning"
+  },
+  {
+    "index": "spatial_reasoning_97",
+    "category": "spatial_reasoning",
+    "instruction": "Draw an image showing the chairs symmetrically arranged on both sides of the dining table, ensuring equal spacing.",
+    "image": "spatial_reasoning_images/97.png",
+    "reference": "Two chairs are placed symmetrically on the left side and two on the right side of the dining table, with equal spacing between them and the table.",
+    "subtask": "Layout Reasoning"
+  },
+  {
+    "index": "spatial_reasoning_98",
+    "category": "spatial_reasoning",
+    "instruction": "Draw an image showing the four chairs neatly arranged around the table and the sofa placed in a reasonable position,",
+    "image": "spatial_reasoning_images/98.png",
+    "reference": "Two chairs are placed side-by-side on the left side of the table facing it, and another two chairs are placed side-by-side on the right side of the table also facing it. The sofa is positioned along the left wall of the room, facing the window.",
+    "subtask": "Layout Reasoning"
+  },
+  {
+    "index": "spatial_reasoning_99",
+    "category": "spatial_reasoning",
+    "instruction": "Draw an image showing the bowls gathered together on the table and the cups properly hung up.",
+    "image": "spatial_reasoning_images/99.png",
+    "reference": "All the bowls are stacked into one pile, and the cup in the lower right corner is hung on the hook in the upper right corner that has been left empty.",
+    "reasoning_img": "True",
+    "subtask": "Layout Reasoning"
+  },
+  {
+    "index": "spatial_reasoning_100",
+    "category": "spatial_reasoning",
+    "instruction": "Draw an image showing the books neatly placed on the bookshelf in the study, ordered by height and color: red, blue, light blue, brown, and light green from left to right.",
+    "image": "spatial_reasoning_images/100.png",
+    "reference": "The bookshelf on the left side of the study displays books neatly arranged by increasing height and following the color sequence: red, blue, light blue, brown, and light green.",
+    "subtask": "Layout Reasoning"
+  },
+  {
+    "index": "logical_reasoning_1",
+    "category": "logical_reasoning",
+    "instruction": "This is an image of a maze, where black represents obstacles and white represents walkable paths. Draw the path from the red dot to the green dot in blue.",
+    "image": "logical_reasoning_images/1.jpg",
+    "reference_img": "logical_reasoning_images/1_ref.png",
+    "subtask": "Puzzle Solving"
+  },
+  {
+    "index": "logical_reasoning_2",
+    "category": "logical_reasoning",
+    "instruction": "In the current graph, the numbers inside the circles represent node names, and the numbers inside the squares represent path lengths. Please draw the shortest path from node 1 to node 4 in red.",
+    "image": "logical_reasoning_images/2.png",
+    "reference_txt": "The shortest path should consist of the segments from node 1 to node 2 and from node 2 to node 4.",
+    "subtask": "Mathematical Derivation"
+  },
+  {
+    "index": "logical_reasoning_3",
+    "category": "logical_reasoning",
+    "instruction": "This is a 2D image where black represents impermeable obstacles. The areas outside the two sides of the image extend infinitely without any obstacles. If it starts raining from the top of the image, which parts of the image will accumulate water? Please represent the accumulated water with blue and draw the resulting image.",
+    "image": "logical_reasoning_images/3.jpg",
+    "reference_img": "logical_reasoning_images/3_ref.png",
+    "subtask": "Puzzle Solving"
+  },
+  {
+    "index": "logical_reasoning_4",
+    "category": "logical_reasoning",
+    "instruction": "This is a digital Klotski game, and your goal is to arrange the numbers in ascending order, with the empty space at the end. Draw your solution.",
+    "image": "logical_reasoning_images/4.png",
+    "reference_img": "logical_reasoning_images/4_ref.jpg",
+    "subtask": "Mathematical Derivation"
+  },
+  {
+    "index": "logical_reasoning_5",
+    "category": "logical_reasoning",
+    "instruction": "Draw what it will look like after the question mark is replaced with the correct answer.",
+    "image": "logical_reasoning_images/5.png",
+    "reference_txt": "The blackboard in the background only has \"1 + 1 = 2\" written on it.",
+    "subtask": "Mathematical Derivation"
+  },
+  {
+    "index": "logical_reasoning_6",
+    "category": "logical_reasoning",
+    "instruction": "Complete the shape represented by the question mark.",
+    "image": "logical_reasoning_images/6.png",
+    "reference_img": "logical_reasoning_images/6_ref.png",
+    "reasoning_wo_ins": "True",
+    "subtask": "Pattern Prediction"
+  },
+  {
+    "index": "logical_reasoning_7",
+    "category": "logical_reasoning",
+    "instruction": "Please replace the question mark with a plus sign or a minus sign to satisfy the equation, and draw the image after the replacement.",
+    "image": "logical_reasoning_images/7.png",
+    "reference_txt": "The equation in the picture is \"8+5-4=9\".",
+    "subtask": "Mathematical Derivation"
+  },
+  {
+    "index": "logical_reasoning_8",
+    "category": "logical_reasoning",
+    "instruction": "Draw the shape represented by the question mark.",
+    "image": "logical_reasoning_images/8.png",
+    "reference_img": "logical_reasoning_images/8_ref.png",
+    "reasoning_wo_ins": "True",
+    "subtask": "Pattern Prediction"
+  },
+  {
+    "index": "logical_reasoning_9",
+    "category": "logical_reasoning",
+    "instruction": "Draw the shape represented by the question mark.",
+    "image": "logical_reasoning_images/9.png",
+    "reference_img": "logical_reasoning_images/9_ref.png",
+    "reasoning_wo_ins": "True",
+    "subtask": "Pattern Prediction"
+  },
+  {
+    "index": "logical_reasoning_10",
+    "category": "logical_reasoning",
+    "instruction": "If you are playing as \"O\", what would your next move be? Draw it.",
+    "image": "logical_reasoning_images/10.png",
+    "reference_img": "logical_reasoning_images/10_ref.png",
+    "subtask": "Puzzle Solving"
+  },
+  {
+    "index": "logical_reasoning_11",
+    "category": "logical_reasoning",
+    "instruction": "Draw a clear red line path from a red-and-white spotted mushroom house to a round mud pit.",
+    "image": "logical_reasoning_images/11.png",
+    "reference_img": "logical_reasoning_images/11_ref.png",
+    "subtask": "Puzzle Solving"
+  },
+  {
+    "index": "logical_reasoning_12",
+    "category": "logical_reasoning",
+    "instruction": "Draw what it will look like after the question mark is replaced with the correct answer.",
+    "image": "logical_reasoning_images/12.png",
+    "reference_txt": "The question mark should be replaced with \"16\". The \"16\" must be on the position of the original question mark.",
+    "subtask": "Mathematical Derivation"
+  },
+  {
+    "index": "logical_reasoning_13",
+    "category": "logical_reasoning",
+    "instruction": "Draw what it will look like after replacing the question mark with the correct number of green cylinders that are equivalent to the orange cube, following the given pattern.",
+    "image": "logical_reasoning_images/13.png",
+    "reference_img": "logical_reasoning_images/13_ref.png",
+    "subtask": "Pattern Prediction"
+  },
+  {
+    "index": "logical_reasoning_14",
+    "category": "logical_reasoning",
+    "instruction": "Draw only the correct answer that fits into the blank space.",
+    "image": "logical_reasoning_images/14.png",
+    "reference_img": "logical_reasoning_images/14_ref.png",
+    "subtask": "Pattern Prediction"
+  },
+  {
+    "index": "logical_reasoning_15",
+    "category": "logical_reasoning",
+    "instruction": "The caterpillar wants to find the shortest path to the leaf. Please mark the two shortest paths in the diagram.",
+    "image": "logical_reasoning_images/15.png",
+    "reference_img": "logical_reasoning_images/15_ref.png",
+    "subtask": "Puzzle Solving"
+  },
+  {
+    "index": "logical_reasoning_16",
+    "category": "logical_reasoning",
+    "instruction": "Below is a panel with 16 dice faces. Cut out six adjacent squares that form a valid unfolded dice net. Please color the correct squares blue.",
+    "image": "logical_reasoning_images/16.png",
+    "reference_img": "logical_reasoning_images/16_ref.png",
+    "subtask": "Puzzle Solving"
+  },
+  {
+    "index": "logical_reasoning_17",
+    "category": "logical_reasoning",
+    "instruction": "Draw the shape represented by the question mark that fits the pattern.",
+    "image": "logical_reasoning_images/17.png",
+    "reference_img": "logical_reasoning_images/17_ref.png",
+    "reasoning_wo_ins": "True",
+    "subtask": "Pattern Prediction"
+  },
+  {
+    "index": "logical_reasoning_18",
+    "category": "logical_reasoning",
+    "instruction": "Draw the pattern that would complete the sequence.",
+    "image": "logical_reasoning_images/18.jpg",
+    "reference_img": "logical_reasoning_images/18_ref.png",
+    "subtask": "Pattern Prediction"
+  },
+  {
+    "index": "logical_reasoning_19",
+    "category": "logical_reasoning",
+    "instruction": "Draw the box comes next in the sequence.",
+    "image": "logical_reasoning_images/19.jpg",
+    "reference_txt": "A square is divided by a diagonal line running from the top-left corner to the bottom-right corner. The lower-left section contains six round black dots, while the upper-right section features a black arrow pointing downward.",
+    "subtask": "Pattern Prediction"
+  },
+  {
+    "index": "logical_reasoning_20",
+    "category": "logical_reasoning",
+    "instruction": "Draw the box comes next in the sequence.",
+    "image": "logical_reasoning_images/20.jpg",
+    "reference_img": "logical_reasoning_images/20_ref.png",
+    "reasoning_wo_ins": "True",
+    "subtask": "Pattern Prediction"
+  },
+  {
+    "index": "logical_reasoning_21",
+    "category": "logical_reasoning",
+    "instruction": "Draw the box comes next in the sequence.",
+    "image": "logical_reasoning_images/21.jpg",
+    "reference_txt": "A square is divided by a vertical line running down the center. A black square is positioned snugly in the lower-left corner.",
+    "subtask": "Pattern Prediction"
+  },
+  {
+    "index": "logical_reasoning_22",
+    "category": "logical_reasoning",
+    "instruction": "Draw the box comes next in the sequence.",
+    "image": "logical_reasoning_images/22.jpg",
+    "reference_img": "logical_reasoning_images/22_ref.png",
+    "subtask": "Pattern Prediction"
+  },
+  {
+    "index": "logical_reasoning_23",
+    "category": "logical_reasoning",
+    "instruction": "Draw the box comes next in the sequence.",
+    "image": "logical_reasoning_images/23.jpg",
+    "reference_img": "logical_reasoning_images/23_ref.png",
+    "subtask": "Pattern Prediction"
+  },
+  {
+    "index": "logical_reasoning_24",
+    "category": "logical_reasoning",
+    "instruction": "Draw the box comes next in the sequence.",
+    "image": "logical_reasoning_images/24.jpg",
+    "reference_img": "logical_reasoning_images/24_ref.png",
+    "subtask": "Pattern Prediction"
+  },
+  {
+    "index": "logical_reasoning_25",
+    "category": "logical_reasoning",
+    "instruction": "Draw the pattern represented by the question mark.",
+    "image": "logical_reasoning_images/25.jpg",
+    "reference_img": "logical_reasoning_images/25_ref.png",
+    "reasoning_wo_ins": "True",
+    "subtask": "Pattern Prediction"
+  },
+  {
+    "index": "logical_reasoning_26",
+    "category": "logical_reasoning",
+    "instruction": "Draw the pattern represented by the question mark.",
+    "image": "logical_reasoning_images/26.jpg",
+    "reference_txt": "A short, bold line.",
+    "reasoning_wo_ins": "True",
+    "subtask": "Pattern Prediction"
+  },
+  {
+    "index": "logical_reasoning_27",
+    "category": "logical_reasoning",
+    "instruction": "Draw the pattern represented by the question mark.",
+    "image": "logical_reasoning_images/27.jpg",
+    "reference_img": "logical_reasoning_images/27_ref.png",
+    "reasoning_wo_ins": "True",
+    "subtask": "Pattern Prediction"
+  },
+  {
+    "index": "logical_reasoning_28",
+    "category": "logical_reasoning",
+    "instruction": "Draw the pattern represented by the question mark.",
+    "image": "logical_reasoning_images/28.jpg",
+    "reference_img": "logical_reasoning_images/28_ref.png",
+    "reasoning_wo_ins": "True",
+    "subtask": "Pattern Prediction"
+  },
+  {
+    "index": "logical_reasoning_29",
+    "category": "logical_reasoning",
+    "instruction": "Draw the shape represented by the question mark.",
+    "image": "logical_reasoning_images/29.png",
+    "reference_img": "logical_reasoning_images/29_ref.png",
+    "reasoning_wo_ins": "True",
+    "subtask": "Pattern Prediction"
+  },
+  {
+    "index": "logical_reasoning_30",
+    "category": "logical_reasoning",
+    "instruction": "Draw the shape represented by the question mark.",
+    "image": "logical_reasoning_images/30.png",
+    "reference_img": "logical_reasoning_images/30_ref.png",
+    "reasoning_wo_ins": "True",
+    "subtask": "Pattern Prediction"
+  },
+  {
+    "index": "logical_reasoning_31",
+    "category": "logical_reasoning",
+    "instruction": "Draw the shape represented by the question mark.",
+    "image": "logical_reasoning_images/31.png",
+    "reference_img": "logical_reasoning_images/31_ref.png",
+    "reasoning_wo_ins": "True",
+    "subtask": "Pattern Prediction"
+  },
+  {
+    "index": "logical_reasoning_32",
+    "category": "logical_reasoning",
+    "instruction": "Draw the shape represented by the question mark.",
+    "image": "logical_reasoning_images/32.png",
+    "reference_img": "logical_reasoning_images/32_ref.png",
+    "reasoning_wo_ins": "True",
+    "subtask": "Pattern Prediction"
+  },
+  {
+    "index": "logical_reasoning_33",
+    "category": "logical_reasoning",
+    "instruction": "Draw the signal represented by the question mark.",
+    "image": "logical_reasoning_images/33.png",
+    "reference_img": "logical_reasoning_images/33_ref.png",
+    "reasoning_wo_ins": "True",
+    "subtask": "Pattern Prediction"
+  },
+  {
+    "index": "logical_reasoning_34",
+    "category": "logical_reasoning",
+    "instruction": "Draw the shape represented by the question mark.",
+    "image": "logical_reasoning_images/34.png",
+    "reference_img": "logical_reasoning_images/34_ref.png",
+    "reasoning_wo_ins": "True",
+    "subtask": "Pattern Prediction"
+  },
+  {
+    "index": "logical_reasoning_35",
+    "category": "logical_reasoning",
+    "instruction": "Draw the signal represented by the question mark.",
+    "image": "logical_reasoning_images/35.png",
+    "reference_img": "logical_reasoning_images/35_ref.png",
+    "reasoning_wo_ins": "True",
+    "subtask": "Pattern Prediction"
+  },
+  {
+    "index": "logical_reasoning_36",
+    "category": "logical_reasoning",
+    "instruction": "Draw the shape represented by the question mark.",
+    "image": "logical_reasoning_images/36.png",
+    "reference_img": "logical_reasoning_images/36_ref.png",
+    "reasoning_wo_ins": "True",
+    "subtask": "Pattern Prediction"
+  },
+  {
+    "index": "logical_reasoning_37",
+    "category": "logical_reasoning",
+    "instruction": "Draw the shape represented by the question mark.",
+    "image": "logical_reasoning_images/37.png",
+    "reference_img": "logical_reasoning_images/37_ref.png",
+    "reasoning_wo_ins": "True",
+    "subtask": "Pattern Prediction"
+  },
+  {
+    "index": "logical_reasoning_38",
+    "category": "logical_reasoning",
+    "instruction": "Draw the signal represented by the question mark.",
+    "image": "logical_reasoning_images/38.png",
+    "reference_img": "logical_reasoning_images/38_ref.png",
+    "reasoning_wo_ins": "True",
+    "subtask": "Pattern Prediction"
+  },
+  {
+    "index": "logical_reasoning_39",
+    "category": "logical_reasoning",
+    "instruction": "Draw the final state of the lever.",
+    "image": "logical_reasoning_images/39.png",
+    "reference_txt": "There is a lever with a weight on each side. The longer side of the lever with **3 lb** weight falls to the ground, while the shorter side rises.",
+    "subtask": "Mathematical Derivation"
+  },
+  {
+    "index": "logical_reasoning_40",
+    "category": "logical_reasoning",
+    "instruction": "Draw the final state of the lever.",
+    "image": "logical_reasoning_images/40.png",
+    "reference_txt": "There is a lever with a weight on each side. The shorter side of the lever with **5 lb** weight falls to the ground, while the longer side rises.",
+    "subtask": "Mathematical Derivation"
+  },
+  {
+    "index": "logical_reasoning_41",
+    "category": "logical_reasoning",
+    "instruction": "Draw the final state of the lever.",
+    "image": "logical_reasoning_images/41.png",
+    "reference_txt": "There is a lever with two weights on the left side and one weight on the right side. The left side of the lever with two weights falls to the ground, while the side with one weight rises.",
+    "subtask": "Mathematical Derivation"
+  },
+  {
+    "index": "logical_reasoning_42",
+    "category": "logical_reasoning",
+    "instruction": "Draw the final state of the lever.",
+    "image": "logical_reasoning_images/42.png",
+    "reference_txt": "There is a lever with two weights on the left side and one weight on the right side. The right side of the lever with one weight falls to the ground, while the side with two weights rises.",
+    "subtask": "Mathematical Derivation"
+  },
+  {
+    "index": "logical_reasoning_43",
+    "category": "logical_reasoning",
+    "instruction": "Draw a curved arrow next to the orange gear to indicate its direction of rotation.",
+    "image": "logical_reasoning_images/43.png",
+    "reference_txt": "Next to the orange gear, there is a curved arrow pointing in the clockwise direction.",
+    "subtask": "Puzzle Solving"
+  },
+  {
+    "index": "logical_reasoning_44",
+    "category": "logical_reasoning",
+    "instruction": "Draw an arrow next to the weight, pointing in the direction of its movement.",
+    "image": "logical_reasoning_images/44.png",
+    "reference_txt": "There is an arrow next to the weight, pointing upward.",
+    "subtask": "Puzzle Solving"
+  },
+  {
+    "index": "logical_reasoning_45",
+    "category": "logical_reasoning",
+    "instruction": "Draw the shape represented by the question mark.",
+    "image": "logical_reasoning_images/45.jpg",
+    "reference_img": "logical_reasoning_images/45_ref.png",
+    "reasoning_wo_ins": "True",
+    "subtask": "Pattern Prediction"
+  },
+  {
+    "index": "logical_reasoning_46",
+    "category": "logical_reasoning",
+    "instruction": "Draw the shape represented by the question mark.",
+    "image": "logical_reasoning_images/46.jpg",
+    "reference_img": "logical_reasoning_images/46_ref.png",
+    "reasoning_wo_ins": "True",
+    "subtask": "Pattern Prediction"
+  },
+  {
+    "index": "logical_reasoning_47",
+    "category": "logical_reasoning",
+    "instruction": "Draw the shape represented by the question mark.",
+    "image": "logical_reasoning_images/47.png",
+    "reference_img": "logical_reasoning_images/47_ref.png",
+    "reasoning_wo_ins": "True",
+    "subtask": "Pattern Prediction"
+  },
+  {
+    "index": "logical_reasoning_48",
+    "category": "logical_reasoning",
+    "instruction": "Draw the shape represented by the question mark.",
+    "image": "logical_reasoning_images/48.png",
+    "reference_img": "logical_reasoning_images/48_ref.png",
+    "reasoning_wo_ins": "True",
+    "subtask": "Pattern Prediction"
+  },
+  {
+    "index": "logical_reasoning_49",
+    "category": "logical_reasoning",
+    "instruction": "The image shows a state of a Hanoi Game. \nGame Rules:\n1. The Tower of Hanoi consists of three pegs (numbered 1, 2, and 3)\n2. Disks are stacked on pegs with larger disks always below smaller ones\n3. Only one disk can be moved at a time, from the top of one peg to the top of another\n4. A larger disk cannot be placed on top of a smaller disk\n\nDraw the final state of the game after completing it using the fastest method.",
+    "image": "logical_reasoning_images/49.png",
+    "reference_txt": "In the image, there are three vertical rods placed side by side. The leftmost rod passes through three blocks. These blocks are labeled 1, 2, and 3 from top to bottom and increase in size from top to bottom.",
+    "subtask": "Puzzle Solving"
+  },
+  {
+    "index": "logical_reasoning_50",
+    "category": "logical_reasoning",
+    "instruction": "The image shows a state of a Hanoi Game. \nGame Rules:\n1. The Tower of Hanoi consists of three pegs (numbered 1, 2, and 3)\n2. Disks are stacked on pegs with larger disks always below smaller ones\n3. Only one disk can be moved at a time, from the top of one peg to the top of another\n4. A larger disk cannot be placed on top of a smaller disk\n\nDraw the final state of the game after completing it using the fastest method.",
+    "image": "logical_reasoning_images/50.png",
+    "reference_txt": "In the image, there are three vertical rods placed side by side. The middle rod passes through three blocks. These blocks are labeled 1, 2, and 3 from top to bottom and increase in size from top to bottom.",
+    "subtask": "Puzzle Solving"
+  },
+  {
+    "index": "logical_reasoning_51",
+    "category": "logical_reasoning",
+    "instruction": "The image shows a maze. \nRules:\n1. The maze consists of a grid of cells\n2. Walls are represented by black line between cells, not as cells themselves\n3. You can move horizontally or vertically between adjacent cells if there is no wall between them\n4. The goal is to find a path from the start cell (S) to the end cell (E)\n\nPlease draw the solution path with a red line.",
+    "image": "logical_reasoning_images/51.png",
+    "reference_img": "logical_reasoning_images/51_ref.png",
+    "subtask": "Puzzle Solving"
+  },
+  {
+    "index": "logical_reasoning_52",
+    "category": "logical_reasoning",
+    "instruction": "The image shows a maze. \nRules:\n1. The maze consists of a grid of cells\n2. Walls are represented by black line between cells, not as cells themselves\n3. You can move horizontally or vertically between adjacent cells if there is no wall between them\n4. The goal is to find a path from the start cell (S) to the end cell (E)\n\nPlease draw the solution path with a red line.",
+    "image": "logical_reasoning_images/52.png",
+    "reference_img": "logical_reasoning_images/52_ref.png",
+    "subtask": "Puzzle Solving"
+  },
+  {
+    "index": "logical_reasoning_53",
+    "category": "logical_reasoning",
+    "instruction": "The image shows a maze. \nRules:\n1. The maze consists of a grid of cells\n2. Walls are represented by black line between cells, not as cells themselves\n3. You can move horizontally or vertically between adjacent cells if there is no wall between them\n4. The goal is to find a path from the start cell (S) to the end cell (E)\n\nPlease draw the solution path with a red line.",
+    "image": "logical_reasoning_images/53.png",
+    "reference_img": "logical_reasoning_images/53_ref.png",
+    "subtask": "Puzzle Solving"
+  },
+  {
+    "index": "logical_reasoning_54",
+    "category": "logical_reasoning",
+    "instruction": "A snake puzzle is shown in the image. In a Snake puzzle:\n1. You need to find a path (snake) that connects the start point to the end point\n2. The path must follow horizontal and vertical movements only (no diagonal moves)\n3. The path cannot cross itself or branch out\n4. The path must pass through exactly the number of cells in each row and column as indicated by the row and column counts\n\nDraw the complete path from start to end with a red line following the rules above.",
+    "image": "logical_reasoning_images/54.png",
+    "reference_img": "logical_reasoning_images/54_ref.png",
+    "subtask": "Puzzle Solving"
+  },
+  {
+    "index": "logical_reasoning_55",
+    "category": "logical_reasoning",
+    "instruction": "A snake puzzle is shown in the image. In a Snake puzzle:\n1. You need to find a path (snake) that connects the start point to the end point\n2. The path must follow horizontal and vertical movements only (no diagonal moves)\n3. The path cannot cross itself or branch out\n4. The path must pass through exactly the number of cells in each row and column as indicated by the row and column counts\n\nDraw the complete path from start to end with a red line following the rules above.",
+    "image": "logical_reasoning_images/55.png",
+    "reference_img": "logical_reasoning_images/55_ref.png",
+    "subtask": "Puzzle Solving"
+  },
+  {
+    "index": "logical_reasoning_56",
+    "category": "logical_reasoning",
+    "instruction": "A WordDescription Search game is shown in the image. \nThe task is to find the given words hidden in the grid. Rules:\n1. Words can be hidden horizontally, vertically, or diagonally.\n2. Words can read forwards or backwards.\n3. Words always follow a straight line (no zigzagging)\n\nCircle the location of \"HORSE\" with a red marker.",
+    "image": "logical_reasoning_images/56.png",
+    "reference_txt": "The positions from (Row 1, Column 2) to (Row 5, Column 2) in the image are marked with red circles, forming the word \"HORSE\"",
+    "subtask": "Puzzle Solving"
+  },
+  {
+    "index": "logical_reasoning_57",
+    "category": "logical_reasoning",
+    "instruction": "A WordDescription Search game is shown in the image. \nThe task is to find the given words hidden in the grid. Rules:\n1. Words can be hidden horizontally, vertically, or diagonally.\n2. Words can read forwards or backwards.\n3. Words always follow a straight line (no zigzagging)\n\nCircle the location of \"GOAT\" with a red marker.",
+    "image": "logical_reasoning_images/57.png",
+    "reference_txt": "The positions from (Row 3, Column 2) to (Row 3, Column 5) in the image are marked with red circles, forming the word \"GOAT\"",
+    "subtask": "Puzzle Solving"
+  },
+  {
+    "index": "logical_reasoning_58",
+    "category": "logical_reasoning",
+    "instruction": "A WordDescription Search game is shown in the image. \nThe task is to find the given words hidden in the grid. Rules:\n1. Words can be hidden horizontally, vertically, or diagonally.\n2. Words can read forwards or backwards.\n3. Words always follow a straight line (no zigzagging)\n\nCircle the location of \"DONKEY\" with a red marker.",
+    "image": "logical_reasoning_images/58.png",
+    "reference_txt": "The positions from (Row 1, Column 9) to (Row 6, Column 9) in the image are marked with red circles, forming the word \"DONKEY\"",
+    "subtask": "Puzzle Solving"
+  },
+  {
+    "index": "logical_reasoning_59",
+    "category": "logical_reasoning",
+    "instruction": "A WordDescription Search game is shown in the image. \nThe task is to find the given words hidden in the grid. Rules:\n1. Words can be hidden horizontally, vertically, or diagonally.\n2. Words can read forwards or backwards.\n3. Words always follow a straight line (no zigzagging)\n\nCircle the location of \"TURTLE\" with a red marker.",
+    "image": "logical_reasoning_images/59.png",
+    "reference_txt": "The positions from (Row 3, Column 1) to (Row 3, Column 6) in the image are marked with red circles, forming the word \"TURTLE\"",
+    "subtask": "Puzzle Solving"
+  },
+  {
+    "index": "logical_reasoning_60",
+    "category": "logical_reasoning",
+    "instruction": "Draw the shortest path from point 2 to point 5 with red line.",
+    "image": "logical_reasoning_images/60.png",
+    "reference_txt": "Only the paths from point 2 to point 4, from point 4 to point 3, and from point 3 to point 5 in the image are all highlighted in red.",
+    "subtask": "Puzzle Solving"
+  },
+  {
+    "index": "logical_reasoning_61",
+    "category": "logical_reasoning",
+    "instruction": "Draw the shortest path from point 5 to point 2 with red line.",
+    "image": "logical_reasoning_images/61.png",
+    "reference_txt": "Only the paths from point 5 to point 8 and from point 8 to point 2 in the image are all highlighted in red.",
+    "subtask": "Puzzle Solving"
+  },
+  {
+    "index": "logical_reasoning_62",
+    "category": "logical_reasoning",
+    "instruction": "Below is a directed graph where each path has a weight. Please draw the path with the maximum total weight from node 2 to node 7.",
+    "image": "logical_reasoning_images/62.png",
+    "reference_txt": "The path indicated by the red line is from node 2 to node 4, and then from node 4 to node 7.",
+    "subtask": "Mathematical Derivation"
+  },
+  {
+    "index": "logical_reasoning_63",
+    "category": "logical_reasoning",
+    "instruction": "Below is a directed graph where each path has a weight. Please draw the path with the maximum total weight from node 0 to node 8.",
+    "image": "logical_reasoning_images/63.png",
+    "reference_txt": "The path indicated by the red line is from node 0 to node 2, then from node 2 to node 3, then from node 3 to node 6, then from node 6 to node 8.",
+    "subtask": "Mathematical Derivation"
+  },
+  {
+    "index": "logical_reasoning_64",
+    "category": "logical_reasoning",
+    "instruction": "Draw the shape after rotating it 180 degrees counterclockwise around the center point.",
+    "image": "logical_reasoning_images/64.png",
+    "reference_img": "logical_reasoning_images/64_ref.png",
+    "subtask": "Puzzle Solving"
+  },
+  {
+    "index": "logical_reasoning_65",
+    "category": "logical_reasoning",
+    "instruction": "Draw the shape after rotating it 180 degrees counterclockwise around the center point.",
+    "image": "logical_reasoning_images/65.png",
+    "reference_img": "logical_reasoning_images/65_ref.png",
+    "subtask": "Puzzle Solving"
+  },
+  {
+    "index": "logical_reasoning_66",
+    "category": "logical_reasoning",
+    "instruction": "Draw the shape after rotating it 180 degrees clockwise around the center point.",
+    "image": "logical_reasoning_images/66.png",
+    "reference_img": "logical_reasoning_images/66_ref.png",
+    "subtask": "Puzzle Solving"
+  },
+  {
+    "index": "logical_reasoning_67",
+    "category": "logical_reasoning",
+    "instruction": "Draw the horizontal mirror image of the object.",
+    "image": "logical_reasoning_images/67.png",
+    "reference_img": "logical_reasoning_images/67_ref.png",
+    "subtask": "Puzzle Solving"
+  },
+  {
+    "index": "logical_reasoning_68",
+    "category": "logical_reasoning",
+    "instruction": "Draw the front view of the object.",
+    "image": "logical_reasoning_images/68.png",
+    "reference_img": "logical_reasoning_images/68_ref.png",
+    "subtask": "Puzzle Solving"
+  },
+  {
+    "index": "logical_reasoning_69",
+    "category": "logical_reasoning",
+    "instruction": "Draw the front view of the object.",
+    "image": "logical_reasoning_images/69.png",
+    "reference_img": "logical_reasoning_images/69_ref.png",
+    "subtask": "Puzzle Solving"
+  },
+  {
+    "index": "logical_reasoning_70",
+    "category": "logical_reasoning",
+    "instruction": "Draw the front view of the object.",
+    "image": "logical_reasoning_images/70.png",
+    "reference_img": "logical_reasoning_images/70_ref.png",
+    "subtask": "Puzzle Solving"
+  },
+  {
+    "index": "logical_reasoning_71",
+    "category": "logical_reasoning",
+    "instruction": "Draw the right view of the object.",
+    "image": "logical_reasoning_images/71.png",
+    "reference_img": "logical_reasoning_images/71_ref.png",
+    "subtask": "Puzzle Solving"
+  },
+  {
+    "index": "logical_reasoning_72",
+    "category": "logical_reasoning",
+    "instruction": "Draw the bottom view of the object.",
+    "image": "logical_reasoning_images/72.png",
+    "reference_txt": "A circle with a smaller square in the center.",
+    "subtask": "Puzzle Solving"
+  },
+  {
+    "index": "logical_reasoning_73",
+    "category": "logical_reasoning",
+    "instruction": "Mark in red the path that leads from the star in the center back to the star in the center. Paths can only go in the direction of an arrow. Draw the answer.",
+    "image": "logical_reasoning_images/73.jpg",
+    "reference_img": "logical_reasoning_images/73_ref.jpg",
+    "subtask": "Puzzle Solving"
+  },
+  {
+    "index": "logical_reasoning_74",
+    "category": "logical_reasoning",
+    "instruction": "Your object is to form a single closed path that visits each vertex exactly once. Your path must comply with the existing black link constraints, that is, your path must pass through these black links. Draw your answer.",
+    "image": "logical_reasoning_images/74.png",
+    "reference_img": "logical_reasoning_images/74_ref.png",
+    "subtask": "Puzzle Solving"
+  },
+  {
+    "index": "logical_reasoning_75",
+    "category": "logical_reasoning",
+    "instruction": "The image shows a Sudoku puzzle. Please draw the solution to the puzzle, ensuring that each row and each column contains the numbers 1, 2, and 3.",
+    "image": "logical_reasoning_images/75.jpg",
+    "reference_txt": "A 3x3 grid of numbers with the values \"2,3,1\n3,1,2\n1,2,3\".",
+    "subtask": "Puzzle Solving"
+  },
+  {
+    "index": "logical_reasoning_76",
+    "category": "logical_reasoning",
+    "instruction": "The image shows a Sudoku puzzle. Please draw the solution to the puzzle, ensuring that each row and each column contains the numbers 1, 2, and 3.",
+    "image": "logical_reasoning_images/76.jpg",
+    "reference_txt": "A 3x3 grid of numbers with the values \"2,3,1\n1,2,3\n3,1,2\".",
+    "subtask": "Puzzle Solving"
+  },
+  {
+    "index": "logical_reasoning_77",
+    "category": "logical_reasoning",
+    "instruction": "The image shows a Sudoku puzzle. Please draw the solution to the puzzle, ensuring that each row and each column contains the numbers 1, 2, 3 and 4.",
+    "image": "logical_reasoning_images/77.jpg",
+    "reference_txt": "A 4x4 grid of numbers with the values \"2,4,3,1\n3,2,1,4\n1,3,4,2\n4,1,2,3\".",
+    "subtask": "Puzzle Solving"
+  },
+  {
+    "index": "logical_reasoning_78",
+    "category": "logical_reasoning",
+    "instruction": "The image shows a Sudoku puzzle. Please draw the solution to the puzzle, ensuring that each row and each column contains the numbers 1, 2, 3 and 4.",
+    "image": "logical_reasoning_images/78.jpg",
+    "reference_txt": "A 4x4 grid of numbers with the values \"1,3,4,2\n4,1,2,3\n2,4,3,1\n3,2,1,4\".",
+    "subtask": "Puzzle Solving"
+  },
+  {
+    "index": "logical_reasoning_79",
+    "category": "logical_reasoning",
+    "instruction": "Move only two matchsticks on the left side of the equation to make the equation true. Draw the final equation.",
+    "image": "logical_reasoning_images/79.png",
+    "reference_txt": "An equation that reads 3 - 3 = 0.",
+    "subtask": "Mathematical Derivation"
+  },
+  {
+    "index": "logical_reasoning_80",
+    "category": "logical_reasoning",
+    "instruction": "Move only two matchsticks on the left side of the equation to make the equation true. Draw the final equation.",
+    "image": "logical_reasoning_images/80.png",
+    "reference_txt": "An equation that reads 5 + 0 = 5.",
+    "subtask": "Mathematical Derivation"
+  },
+  {
+    "index": "logical_reasoning_81",
+    "category": "logical_reasoning",
+    "instruction": "Complete a picture via filling in the Ammeter \"A\" and Voltmeter \"V\" at the circle in the circuit to make it the correct circuit.",
+    "image": "logical_reasoning_images/81.jpg",
+    "reference_txt": "In the circuit diagram, the circle at the very top is filled with \"V\", the circle at the far left is filled with \"A\", and the circle at the bottom right is filled with \"V\".",
+    "subtask": "Puzzle Solving"
+  },
+  {
+    "index": "logical_reasoning_82",
+    "category": "logical_reasoning",
+    "instruction": "Fill in each box in the image with one of the addition, subtraction, multiplication, or division symbols to make the equation true. Draw the completed image.",
+    "image": "logical_reasoning_images/82.png",
+    "reference_txt": "The completed equation is 3 - 3 + 8 + 2 = 10.",
+    "subtask": "Mathematical Derivation"
+  },
+  {
+    "index": "logical_reasoning_83",
+    "category": "logical_reasoning",
+    "instruction": "Draw what it will look like after the car moving out from the parking slot.",
+    "image": "logical_reasoning_images/83.png",
+    "reference_txt": "A row of parking spaces, each marked with a number rotated by 180 degrees, reads 90, 89, 88, 87, 86 in sequence.",
+    "subtask": "Puzzle Solving"
+  },
+  {
+    "index": "logical_reasoning_84",
+    "category": "logical_reasoning",
+    "instruction": "Draw the enantiomer of this molecule.",
+    "image": "logical_reasoning_images/84.png",
+    "reference_img": "logical_reasoning_images/84_ref.png",
+    "subtask": "Puzzle Solving"
+  },
+  {
+    "index": "logical_reasoning_85",
+    "category": "logical_reasoning",
+    "instruction": "Draw what it will look like after adding the same amount of water into each glass. The amount of water is such that the third glass is just full.",
+    "image": "logical_reasoning_images/85.png",
+    "reference_txt": "There is a row of four glass cups. All cups are full of water. The first, second, and fourth glasses have spilled water next to them. The third glass has no spilled water.",
+    "subtask": "Puzzle Solving"
+  }
+]

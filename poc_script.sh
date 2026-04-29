@@ -1,0 +1,1 @@
+GOOGLE_API_KEY=... OPENAI_API_KEY=... python risebench/code/gemini-2-flash-exp/run_eval.py --sample logical_reasoning_1 --model gemini-2.5-flash-image
